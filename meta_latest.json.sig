@@ -1,10 +1,10 @@
 {
   "ed25519_pubkey_hex": "724cca38bcbcf6c9bf5e9caeda3dc9d4e21bc053d95ece032ca56261113b60a0",
-  "ed25519_signature_hex": "740b2ccaf259646350d787cfa30991a7aefe5d6eb87ec3fcbc7f3b577dece5dd93bbe4265f6dd5b92c34b6501cd937fdc7080b0d1b2152d5837b0ea0aeb48b08",
-  "expires_at_utc": "2026-12-03T06:42:43Z",
-  "file_sha256": "dd20b687db69a4c259dfdec2b1f1cf90f33b8e1a89b32184cae827a79a045bce",
+  "ed25519_signature_hex": "ac34a6ace6602e8bf766434a3b6b8c88e1b8a6a2c267c7baa7454f8c3fbaa95b1843183325f2a41fb1b8665491b587347fb14551b82f387d78b0490c486a7c0b",
+  "expires_at_utc": "2026-12-03T07:30:57Z",
+  "file_sha256": "2ee5439ded492bfb3a1a0a368a143ead6b21d3862d6d8c8709bb41d7a936f85c",
   "game_build_target": "18.7.6007566",
-  "generated_at_utc": "2026-11-30T06:42:43Z",
+  "generated_at_utc": "2026-11-30T07:30:57Z",
   "patch": "18.7",
-  "release_content_sha256": "7bb99fcd72c1569ee13c90780a687aad70b207d9e4b2f6d6ddc0f0fbebfe18a0"
+  "release_content_sha256": "bfefdfd5a3f27ccae25d0e07196e25bfc32aab9a2948f34929e8bde37423ec74"
 }

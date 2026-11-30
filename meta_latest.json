@@ -7671,35 +7671,35 @@
     "cluster_run_id": "426",
     "dirichlet_prior": {
       "alpha_0": [
-        17.543,
-        18.9064,
-        19.771,
-        20.2429,
-        20.4201,
-        20.6237,
-        20.7706,
-        20.5372
+        17.5455,
+        18.9184,
+        19.7755,
+        20.2462,
+        20.4229,
+        20.6302,
+        20.7805,
+        20.5469
       ],
-      "m_hat": 158.815,
+      "m_hat": 158.866,
       "pi_hat": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ]
     },
     "ed25519_pubkey_hex": "724cca38bcbcf6c9bf5e9caeda3dc9d4e21bc053d95ece032ca56261113b60a0",
-    "ed25519_signature_hex": "ee87c4518dcb52a81ef0d066c73c19260695dfa5d32514aa7cc68932a66e3db174c4c70f118cc9221ce9b4d4c95ca181565178296e9daa6d2aa310d78d98f404",
+    "ed25519_signature_hex": "79732e2a7242b6cba1e7c11d4a6d8f8aff9d38cb9d0ce02499c1a3e8dc26e6e058673295fc65181605ee3716121cb3797ae9b1a89e071190b3c133e824674707",
     "embedded_max_age_hours": 336,
     "game_build_target": "18.7.6007566",
     "hud_badge_short": "M18·18.7",
     "max_age_hours": 72,
     "observation_window_utc": {
-      "end": "2026-11-30T06:41:53Z",
+      "end": "2026-11-30T07:30:32Z",
       "start": "2026-11-23T00:00:00Z"
     },
     "parser_version": "5.1.0",
@@ -7726,10 +7726,10 @@
       "queue": 1100,
       "region": "GLOBAL",
       "source": "MetaTFT",
-      "total_placements": 10426726,
+      "total_placements": 10418464,
       "unit": "player_placements"
     },
-    "release_content_sha256": "7bb99fcd72c1569ee13c90780a687aad70b207d9e4b2f6d6ddc0f0fbebfe18a0",
+    "release_content_sha256": "bfefdfd5a3f27ccae25d0e07196e25bfc32aab9a2948f34929e8bde37423ec74",
     "required_joins": [
       "cdragon_vi_vn",
       "metatft_comps",
@@ -7743,10 +7743,10 @@
     "source_sha256": {
       "base_catalog_18_7": "35358af2396785a4505de7537d2d285cfb564d6661c9f83a42d34e7149748e18",
       "cdragon_vi_vn": "1d2b47919838f73a098fc91007643a8fd200c8bd6f7c6167de8cffe160ce8d97",
-      "metatft_comps": "3d2e40b8084fc989d81f155d615119f154fbc14de66c22a88e22ded7c110d5d4",
+      "metatft_comps": "0fec3396bc994f8efd35fe119a27664ef16db5985c62e6d395ff567f14a17c82",
       "metatft_lookup": "cf1f865a6a72ee9da047b2ae8a6c691fbb47880c9987b3f63aff87baa69b0ca1",
-      "metatft_unit_items": "4b4d0a7135290fadeca9fab5d4891db7a9bba7c0b78bb5bfd3fdaec0eb5f794d",
-      "tftacademy": "3763d47ac7311205b767d85284e18e4b7e0243c60309df8120e6fd0914e4c9f6"
+      "metatft_unit_items": "3ac6636bc86eb5a15068efa8205b77356813b941aa631e17a9fb2bc49014b119",
+      "tftacademy": "babc129adad997fae320b564c57fd51fc54b3025b0c26db9206900887de14088"
     },
     "supported_game_builds": [
       "18.7.6007566",
@@ -7757,31 +7757,31 @@
   "comps": [
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 3.6706,
-      "avg_place_raw": 3.6697,
+      "avg_place_posterior": 3.6713,
+      "avg_place_raw": 3.6704,
       "build_deltas_shrunk": {
         "DA_18_Aphelios": {
-          "raw_delta": -0.567,
-          "shrunk_delta": -0.1851
+          "raw_delta": -0.574,
+          "shrunk_delta": -0.1881
         },
         "DA_18_Zyra": {
-          "raw_delta": -1.057,
-          "shrunk_delta": -0.105
+          "raw_delta": -1.009,
+          "shrunk_delta": -0.1009
         },
         "DA_CrimsonRaptor18": {
-          "raw_delta": -0.388,
-          "shrunk_delta": -0.1848
+          "raw_delta": -0.387,
+          "shrunk_delta": -0.1844
         },
         "DA_Sentinel18": {
-          "raw_delta": -0.441,
-          "shrunk_delta": -0.0564
+          "raw_delta": -0.413,
+          "shrunk_delta": -0.054
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426017__f31709e8",
       "core_signature_hash": "7cb58a4f5e39ea06",
-      "count": 172952,
+      "count": 172907,
       "early_item_holder": "DA_18_Xayah",
       "early_units": [
         {
@@ -7815,24 +7815,24 @@
       "min_gold_floor": 30,
       "name_vi": "Chim Mẹ Liên Kích · Aphelios",
       "place_probs_posterior": [
-        0.144413,
-        0.207537,
-        0.17755,
-        0.144706,
-        0.116668,
-        0.092736,
-        0.071254,
-        0.045136
+        0.144416,
+        0.20747,
+        0.177498,
+        0.144582,
+        0.116756,
+        0.092806,
+        0.071318,
+        0.045154
       ],
       "places_raw": [
-        24982,
-        35908,
-        30716,
-        25030,
-        20176,
-        16033,
-        12314,
-        7793
+        24976,
+        35887,
+        30699,
+        25002,
+        20186,
+        16041,
+        12322,
+        7794
       ],
       "preferred_augments": [
         "DA_18_ElderwoodTraitAugment",
@@ -7850,7 +7850,7 @@
       "stock_catalog_jaccard": 1.0,
       "stock_catalog_target_id": "META_Chim_Me_Trieu_Hoi",
       "tier": "S",
-      "top4_rate_posterior": 0.6742,
+      "top4_rate_posterior": 0.674,
       "units": [
         {
           "bis_items": [
@@ -7954,24 +7954,24 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.0421,
-      "avg_place_raw": 4.0418,
+      "avg_place_posterior": 4.0422,
+      "avg_place_raw": 4.0419,
       "build_deltas_shrunk": {
         "DA_18_Hecarim": {
-          "raw_delta": -0.311,
-          "shrunk_delta": -0.1456
+          "raw_delta": -0.307,
+          "shrunk_delta": -0.1437
         },
         "DA_18_Zyra": {
-          "raw_delta": -0.757,
-          "shrunk_delta": -0.2401
+          "raw_delta": -0.76,
+          "shrunk_delta": -0.2415
         },
         "DA_CrimsonRaptor18": {
-          "raw_delta": -0.091,
-          "shrunk_delta": -0.0448
+          "raw_delta": -0.092,
+          "shrunk_delta": -0.0453
         },
         "DA_Krug18": {
-          "raw_delta": -0.593,
-          "shrunk_delta": -0.2157
+          "raw_delta": -0.595,
+          "shrunk_delta": -0.2168
         }
       },
       "carousel_priority": [
@@ -7983,7 +7983,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_mamawood__f31709e8",
       "core_signature_hash": "7cb58a4f5e39ea06",
-      "count": 376623,
+      "count": 376235,
       "early_item_holder": "DA_18_Xayah",
       "early_units": [
         {
@@ -8017,23 +8017,23 @@
       "min_gold_floor": 30,
       "name_vi": "Chim Mẹ Liên Kích · Zyra",
       "place_probs_posterior": [
-        0.12101,
-        0.171298,
-        0.160456,
-        0.143176,
-        0.130047,
-        0.112603,
-        0.092745,
-        0.068665
+        0.121053,
+        0.171225,
+        0.16047,
+        0.143212,
+        0.13004,
+        0.112541,
+        0.092724,
+        0.068735
       ],
       "places_raw": [
-        45577,
-        64523,
-        60437,
-        53926,
-        48979,
-        42406,
-        34924,
+        45546,
+        64429,
+        60380,
+        53884,
+        48926,
+        42339,
+        34880,
         25851
       ],
       "preferred_augments": [
@@ -8052,7 +8052,7 @@
       "stock_catalog_jaccard": 1.0,
       "stock_catalog_target_id": "META_Chim_Me_Trieu_Hoi",
       "tier": "S",
-      "top4_rate_posterior": 0.5959,
+      "top4_rate_posterior": 0.596,
       "units": [
         {
           "bis_items": [
@@ -8150,35 +8150,35 @@
         }
       ],
       "variant_id": "set-18-mamawood__f31709e8",
-      "win_rate_posterior": 0.121
+      "win_rate_posterior": 0.1211
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.0485,
-      "avg_place_raw": 4.0483,
+      "avg_place_posterior": 4.0488,
+      "avg_place_raw": 4.0485,
       "build_deltas_shrunk": {
         "DA_18_Alistar": {
-          "raw_delta": -0.224,
-          "shrunk_delta": -0.1059
+          "raw_delta": -0.226,
+          "shrunk_delta": -0.1068
         },
         "DA_18_LeBlanc": {
-          "raw_delta": -0.821,
-          "shrunk_delta": -0.1664
+          "raw_delta": -0.839,
+          "shrunk_delta": -0.1719
         },
         "DA_18_Morgana": {
-          "raw_delta": -1.117,
-          "shrunk_delta": -0.439
+          "raw_delta": -1.116,
+          "shrunk_delta": -0.4395
         },
         "DA_18_Teemo": {
-          "raw_delta": -0.176,
-          "shrunk_delta": -0.0858
+          "raw_delta": -0.175,
+          "shrunk_delta": -0.0853
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426006__90004199",
       "core_signature_hash": "a61ec9c111af7269",
-      "count": 322405,
+      "count": 322081,
       "early_item_holder": "DA_18_Veigar",
       "early_units": [
         {
@@ -8212,24 +8212,24 @@
       "min_gold_floor": 30,
       "name_vi": "LeBlanc Thần Rừng",
       "place_probs_posterior": [
-        0.097374,
-        0.182308,
-        0.174545,
-        0.152262,
-        0.129644,
-        0.107869,
-        0.089554,
-        0.066444
+        0.097333,
+        0.182302,
+        0.174615,
+        0.152204,
+        0.129631,
+        0.107844,
+        0.089585,
+        0.066486
       ],
       "places_raw": [
-        31392,
-        58787,
-        56282,
-        49094,
-        41798,
-        34774,
-        28866,
-        21412
+        31347,
+        58726,
+        56248,
+        49026,
+        41752,
+        34731,
+        28847,
+        21404
       ],
       "preferred_augments": [
         "DA_18_ElderwoodTraitAugment",
@@ -8347,28 +8347,28 @@
         }
       ],
       "variant_id": "metatft-426006__90004199",
-      "win_rate_posterior": 0.0974
+      "win_rate_posterior": 0.0973
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.0775,
-      "avg_place_raw": 4.0773,
+      "avg_place_posterior": 4.0772,
+      "avg_place_raw": 4.077,
       "build_deltas_shrunk": {
         "DA_18_Alune": {
-          "raw_delta": -0.516,
-          "shrunk_delta": -0.2456
+          "raw_delta": -0.513,
+          "shrunk_delta": -0.2442
         },
         "DA_18_Morgana": {
-          "raw_delta": -0.641,
-          "shrunk_delta": -0.3018
+          "raw_delta": -0.647,
+          "shrunk_delta": -0.3046
         },
         "DA_Sentinel18": {
-          "raw_delta": -0.702,
-          "shrunk_delta": -0.2336
+          "raw_delta": -0.917,
+          "shrunk_delta": -0.2151
         },
         "DA_Taric18": {
-          "raw_delta": -1.013,
-          "shrunk_delta": -0.4227
+          "raw_delta": -1.03,
+          "shrunk_delta": -0.4297
         }
       },
       "carousel_priority": [
@@ -8380,7 +8380,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_ap_95__b73a4de4",
       "core_signature_hash": "58d83473be4e0f26",
-      "count": 389548,
+      "count": 389298,
       "early_item_holder": "DA_Karma18",
       "early_units": [
         {
@@ -8414,24 +8414,24 @@
       "min_gold_floor": 40,
       "name_vi": "Alune Mặt Trăng · Ivern",
       "place_probs_posterior": [
-        0.220055,
-        0.12457,
-        0.109061,
-        0.10686,
-        0.107153,
-        0.112368,
-        0.115733,
-        0.1042
+        0.219975,
+        0.124627,
+        0.109175,
+        0.106867,
+        0.107171,
+        0.112314,
+        0.115732,
+        0.104139
       ],
       "places_raw": [
-        85739,
-        48527,
-        42482,
-        41624,
-        41738,
-        43770,
-        45081,
-        40587
+        85653,
+        48518,
+        42499,
+        41600,
+        41718,
+        43721,
+        45052,
+        40537
       ],
       "preferred_augments": [
         "DA_BirthdayReunion",
@@ -8449,7 +8449,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "S",
-      "top4_rate_posterior": 0.5605,
+      "top4_rate_posterior": 0.5606,
       "units": [
         {
           "bis_items": [
@@ -8557,35 +8557,35 @@
         }
       ],
       "variant_id": "set-18-ap-95__b73a4de4",
-      "win_rate_posterior": 0.2201
+      "win_rate_posterior": 0.22
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.1227,
-      "avg_place_raw": 4.1223,
+      "avg_place_posterior": 4.1218,
+      "avg_place_raw": 4.1214,
       "build_deltas_shrunk": {
         "DA_18_Alune": {
-          "raw_delta": -0.858,
-          "shrunk_delta": -0.3783
+          "raw_delta": -0.861,
+          "shrunk_delta": -0.3794
         },
         "DA_18_ElderDragon": {
-          "raw_delta": -1.475,
-          "shrunk_delta": -0.3562
+          "raw_delta": -1.501,
+          "shrunk_delta": -0.3604
         },
         "DA_18_Morgana": {
-          "raw_delta": -0.754,
-          "shrunk_delta": -0.2994
+          "raw_delta": -0.759,
+          "shrunk_delta": -0.3014
         },
         "DA_Sentinel18": {
-          "raw_delta": -0.52,
-          "shrunk_delta": -0.2076
+          "raw_delta": -0.507,
+          "shrunk_delta": -0.2021
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426027__0c0ba084",
       "core_signature_hash": "f88bf669ea45af54",
-      "count": 171152,
+      "count": 170938,
       "early_item_holder": "DA_18_Cassiopeia",
       "early_units": [
         {
@@ -8619,24 +8619,24 @@
       "min_gold_floor": 40,
       "name_vi": "Alune Mặt Trăng · Rồng Ngàn Tuổi",
       "place_probs_posterior": [
-        0.211339,
-        0.121912,
-        0.11061,
-        0.110029,
-        0.109213,
-        0.114165,
-        0.117271,
-        0.105461
+        0.211364,
+        0.122065,
+        0.110649,
+        0.109904,
+        0.109356,
+        0.114044,
+        0.117236,
+        0.105382
       ],
       "places_raw": [
-        36187,
+        36146,
         20866,
-        18929,
-        18829,
-        18689,
-        19537,
-        20069,
-        18046
+        18912,
+        18784,
+        18690,
+        19492,
+        20038,
+        18010
       ],
       "preferred_augments": [
         "DA_18_CovenTraitAugment",
@@ -8654,7 +8654,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "S",
-      "top4_rate_posterior": 0.5539,
+      "top4_rate_posterior": 0.554,
       "units": [
         {
           "bis_items": [
@@ -8754,28 +8754,28 @@
         }
       ],
       "variant_id": "metatft-426027__0c0ba084",
-      "win_rate_posterior": 0.2113
+      "win_rate_posterior": 0.2114
     },
     {
       "activation_emblem_or_augment": null,
       "avg_place_posterior": 4.1706,
-      "avg_place_raw": 4.1706,
+      "avg_place_raw": 4.1705,
       "build_deltas_shrunk": {
         "DA_18_ElderDragon": {
-          "raw_delta": -0.994,
-          "shrunk_delta": -0.4422
+          "raw_delta": -1.001,
+          "shrunk_delta": -0.4451
         },
         "DA_Brambleback18": {
-          "raw_delta": -0.211,
-          "shrunk_delta": -0.1038
+          "raw_delta": -0.209,
+          "shrunk_delta": -0.1029
         },
         "DA_Krug18": {
-          "raw_delta": -0.245,
-          "shrunk_delta": -0.1163
+          "raw_delta": -0.242,
+          "shrunk_delta": -0.1148
         },
         "DA_Sentinel18": {
-          "raw_delta": -0.564,
-          "shrunk_delta": -0.1473
+          "raw_delta": -0.556,
+          "shrunk_delta": -0.1455
         }
       },
       "carousel_priority": [
@@ -8787,7 +8787,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_tempo_riftbeast__9058f01a",
       "core_signature_hash": "335b88e4cd669729",
-      "count": 903875,
+      "count": 903053,
       "early_item_holder": "DA_Murkwolf18",
       "early_units": [
         {
@@ -8821,24 +8821,24 @@
       "min_gold_floor": 30,
       "name_vi": "Rồng Ngàn Tuổi Quái Rừng · Bụi Gai Đỏ",
       "place_probs_posterior": [
-        0.122927,
-        0.145582,
-        0.153436,
-        0.146873,
-        0.134704,
-        0.118266,
-        0.100061,
-        0.078151
+        0.122962,
+        0.145532,
+        0.153416,
+        0.146945,
+        0.134671,
+        0.118275,
+        0.100031,
+        0.078168
       ],
       "places_raw": [
-        111111,
-        131592,
-        138692,
-        132758,
-        121757,
-        106896,
-        90438,
-        70631
+        111044,
+        131427,
+        138547,
+        132702,
+        121616,
+        106807,
+        90328,
+        70582
       ],
       "preferred_augments": [
         "DA_18_RiftbeastTraitAugment",
@@ -8856,7 +8856,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.5688,
+      "top4_rate_posterior": 0.5689,
       "units": [
         {
           "bis_items": [
@@ -8952,35 +8952,35 @@
         }
       ],
       "variant_id": "set-18-tempo-riftbeast__9058f01a",
-      "win_rate_posterior": 0.1229
+      "win_rate_posterior": 0.123
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemElderwood",
-      "avg_place_posterior": 4.1967,
-      "avg_place_raw": 4.1964,
+      "avg_place_posterior": 4.1966,
+      "avg_place_raw": 4.1963,
       "build_deltas_shrunk": {
         "DA_18_Aphelios": {
-          "raw_delta": -0.38,
-          "shrunk_delta": -0.1754
+          "raw_delta": -0.375,
+          "shrunk_delta": -0.1731
         },
         "DA_18_Ezreal": {
-          "raw_delta": -0.549,
-          "shrunk_delta": -0.1981
+          "raw_delta": -0.543,
+          "shrunk_delta": -0.1957
         },
         "DA_18_Hecarim": {
-          "raw_delta": -0.781,
-          "shrunk_delta": -0.1112
+          "raw_delta": -0.769,
+          "shrunk_delta": -0.1102
         },
         "DA_18_Lillia": {
-          "raw_delta": -1.51,
-          "shrunk_delta": -0.1382
+          "raw_delta": -1.532,
+          "shrunk_delta": -0.1392
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426002__b5fadffe",
       "core_signature_hash": "3a8359127900a29a",
-      "count": 239939,
+      "count": 239709,
       "early_item_holder": "DA_18_Xayah",
       "early_units": [
         {
@@ -9014,24 +9014,24 @@
       "min_gold_floor": 30,
       "name_vi": "Aphelios Thần Rừng · Ezreal",
       "place_probs_posterior": [
-        0.165027,
-        0.128027,
-        0.124469,
-        0.128165,
-        0.127512,
-        0.124206,
-        0.114036,
-        0.088558
+        0.165106,
+        0.127962,
+        0.12448,
+        0.128159,
+        0.127505,
+        0.124125,
+        0.114116,
+        0.088547
       ],
       "places_raw": [
-        39605,
-        30720,
-        29865,
-        30752,
-        30595,
-        29801,
-        27359,
-        21242
+        39586,
+        30675,
+        29839,
+        30721,
+        30564,
+        29753,
+        27352,
+        21219
       ],
       "preferred_augments": [
         "DA_18_ElderwoodTraitAugment",
@@ -9159,28 +9159,28 @@
         }
       ],
       "variant_id": "metatft-426002__b5fadffe",
-      "win_rate_posterior": 0.165
+      "win_rate_posterior": 0.1651
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.2175,
-      "avg_place_raw": 4.2171,
+      "avg_place_posterior": 4.218,
+      "avg_place_raw": 4.2176,
       "build_deltas_shrunk": {
         "DA_18_Aphelios": {
-          "raw_delta": -0.25,
-          "shrunk_delta": -0.1136
+          "raw_delta": -0.252,
+          "shrunk_delta": -0.1145
         },
         "DA_Amumu18": {
           "raw_delta": -0.443,
-          "shrunk_delta": -0.1853
+          "shrunk_delta": -0.1851
         },
         "DA_Nidalee18_AP": {
-          "raw_delta": -0.533,
-          "shrunk_delta": -0.2018
+          "raw_delta": -0.528,
+          "shrunk_delta": -0.1996
         },
         "DA_Sentinel18": {
-          "raw_delta": -0.729,
-          "shrunk_delta": -0.1618
+          "raw_delta": -0.736,
+          "shrunk_delta": -0.1622
         }
       },
       "carousel_priority": [
@@ -9192,7 +9192,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_aphelios_nidalee__3dfc05cc",
       "core_signature_hash": "61a61f180dea4cf6",
-      "count": 146816,
+      "count": 146633,
       "early_item_holder": "DA_18_Akali_AD",
       "early_units": [
         {
@@ -9226,24 +9226,24 @@
       "min_gold_floor": 30,
       "name_vi": "Aphelios Liên Kích · Nidalee",
       "place_probs_posterior": [
-        0.093529,
-        0.148671,
-        0.169191,
-        0.161227,
-        0.137455,
-        0.116875,
-        0.098757,
-        0.074295
+        0.093633,
+        0.148468,
+        0.169204,
+        0.161257,
+        0.137402,
+        0.116918,
+        0.098689,
+        0.074429
       ],
       "places_raw": [
-        13729,
-        21832,
-        24847,
-        23676,
-        20182,
-        17157,
-        14494,
-        10899
+        13727,
+        21775,
+        24818,
+        23651,
+        20149,
+        17142,
+        14466,
+        10905
       ],
       "preferred_augments": [
         "DA_Swordsmith",
@@ -9357,28 +9357,28 @@
         }
       ],
       "variant_id": "set-18-aphelios-nidalee__3dfc05cc",
-      "win_rate_posterior": 0.0935
+      "win_rate_posterior": 0.0936
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.2305,
-      "avg_place_raw": 4.2303,
+      "avg_place_posterior": 4.2302,
+      "avg_place_raw": 4.23,
       "build_deltas_shrunk": {
         "DA_18_Azir": {
-          "raw_delta": -0.421,
-          "shrunk_delta": -0.2042
+          "raw_delta": -0.42,
+          "shrunk_delta": -0.2037
         },
         "DA_18_Rammus": {
-          "raw_delta": -0.584,
-          "shrunk_delta": -0.2659
+          "raw_delta": -0.586,
+          "shrunk_delta": -0.2667
         },
         "DA_18_Zyra": {
-          "raw_delta": -0.9,
-          "shrunk_delta": -0.3896
+          "raw_delta": -0.909,
+          "shrunk_delta": -0.3932
         },
         "DA_Fiddlesticks18": {
-          "raw_delta": -1.716,
-          "shrunk_delta": -0.1014
+          "raw_delta": -1.258,
+          "shrunk_delta": -0.181
         }
       },
       "carousel_priority": [
@@ -9390,7 +9390,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_azir_rammus__f8d09415",
       "core_signature_hash": "807ad01d1c875302",
-      "count": 257170,
+      "count": 257013,
       "early_item_holder": "DA_18_Azir",
       "early_units": [
         {
@@ -9424,24 +9424,24 @@
       "min_gold_floor": 30,
       "name_vi": "Azir Đao Phủ",
       "place_probs_posterior": [
-        0.139132,
-        0.152466,
-        0.134473,
-        0.125774,
-        0.121391,
-        0.114991,
-        0.111184,
-        0.100589
+        0.139052,
+        0.152485,
+        0.134641,
+        0.125746,
+        0.121415,
+        0.114922,
+        0.111201,
+        0.100538
       ],
       "places_raw": [
-        35785,
-        39215,
-        34584,
-        32345,
-        31217,
-        29570,
-        28590,
-        25864
+        35743,
+        39196,
+        34606,
+        32318,
+        31204,
+        29534,
+        28577,
+        25835
       ],
       "preferred_augments": [
         "DA_WandOverflow",
@@ -9459,7 +9459,7 @@
       "stock_catalog_jaccard": 0.6818,
       "stock_catalog_target_id": "META_Azir_Thuc_Vat",
       "tier": "A",
-      "top4_rate_posterior": 0.5518,
+      "top4_rate_posterior": 0.5519,
       "units": [
         {
           "bis_items": [
@@ -9555,20 +9555,20 @@
       "avg_place_raw": 4.2408,
       "build_deltas_shrunk": {
         "DA_18_MasterYi_AD": {
-          "raw_delta": -0.249,
-          "shrunk_delta": -0.115
+          "raw_delta": -0.243,
+          "shrunk_delta": -0.1123
         },
         "DA_KogMaw18_AD": {
-          "raw_delta": -0.775,
-          "shrunk_delta": -0.3278
+          "raw_delta": -0.778,
+          "shrunk_delta": -0.329
         },
         "DA_Nidalee18_AP": {
-          "raw_delta": -1.02,
-          "shrunk_delta": -0.3527
+          "raw_delta": -1.016,
+          "shrunk_delta": -0.3515
         },
         "DA_Vi18": {
-          "raw_delta": -1.118,
-          "shrunk_delta": -0.2642
+          "raw_delta": -1.106,
+          "shrunk_delta": -0.261
         }
       },
       "carousel_priority": [
@@ -9580,7 +9580,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_adaptor_reroll__c07e4423",
       "core_signature_hash": "8e6e98717e038403",
-      "count": 205388,
+      "count": 205368,
       "early_item_holder": "DA_KogMaw18_AD",
       "early_units": [
         {
@@ -9614,24 +9614,24 @@
       "min_gold_floor": 30,
       "name_vi": "Master Yi Đấu Sĩ · Kog'Maw",
       "place_probs_posterior": [
-        0.111719,
-        0.157385,
-        0.146676,
-        0.138938,
-        0.132463,
-        0.119552,
-        0.106909,
-        0.086358
+        0.111753,
+        0.157453,
+        0.146564,
+        0.138937,
+        0.132462,
+        0.119545,
+        0.10691,
+        0.086376
       ],
       "places_raw": [
-        22946,
-        32331,
-        30129,
-        28538,
-        27207,
-        24553,
-        21954,
-        17730
+        22951,
+        32342,
+        30103,
+        28535,
+        27204,
+        24549,
+        21952,
+        17732
       ],
       "preferred_augments": [
         "DA_LatentForge",
@@ -9738,35 +9738,35 @@
         }
       ],
       "variant_id": "set-18-adaptor-reroll__c07e4423",
-      "win_rate_posterior": 0.1117
+      "win_rate_posterior": 0.1118
     },
     {
-      "activation_emblem_or_augment": "DA_18_EmblemInvoker",
-      "avg_place_posterior": 4.277,
-      "avg_place_raw": 4.276,
+      "activation_emblem_or_augment": "DA_18_EmblemVanguard",
+      "avg_place_posterior": 4.2771,
+      "avg_place_raw": 4.2761,
       "build_deltas_shrunk": {
         "DA_18_Alune": {
-          "raw_delta": -1.117,
-          "shrunk_delta": -0.0703
+          "raw_delta": -1.111,
+          "shrunk_delta": -0.0691
         },
         "DA_18_Morgana": {
-          "raw_delta": -1.095,
-          "shrunk_delta": -0.0543
+          "raw_delta": -1.172,
+          "shrunk_delta": -0.0414
         },
         "DA_Brambleback18": {
-          "raw_delta": -0.828,
-          "shrunk_delta": -0.0285
+          "raw_delta": -0.882,
+          "shrunk_delta": -0.0311
         },
         "DA_Sentinel18": {
-          "raw_delta": -1.032,
-          "shrunk_delta": -0.0391
+          "raw_delta": -1.093,
+          "shrunk_delta": -0.0414
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
-      "catalog_target_id": "META_V2_metatft_426009__58c7942a",
+      "catalog_target_id": "META_V2_metatft_426009__215df520",
       "core_signature_hash": "14c52705faa85c73",
-      "count": 50656,
+      "count": 50628,
       "early_item_holder": "DA_18_Sentry",
       "early_units": [
         {
@@ -9798,26 +9798,26 @@
       "levelling_style": "Fast 9",
       "max_level_target": 9,
       "min_gold_floor": 40,
-      "name_vi": "Alune Thuật Sĩ",
+      "name_vi": "Alune Tiên Phong",
       "place_probs_posterior": [
-        0.131979,
-        0.132105,
-        0.139463,
-        0.138291,
-        0.132352,
-        0.122477,
-        0.113998,
-        0.089335
+        0.131776,
+        0.131962,
+        0.139776,
+        0.138367,
+        0.132464,
+        0.122564,
+        0.113785,
+        0.089306
       ],
       "places_raw": [
-        6689,
-        6694,
-        7067,
+        6675,
+        6683,
+        7079,
         7007,
-        6705,
-        6203,
-        5772,
-        4519
+        6707,
+        6204,
+        5758,
+        4515
       ],
       "preferred_augments": [
         "DA_18_RiftbeastTraitAugment",
@@ -9835,7 +9835,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.5418,
+      "top4_rate_posterior": 0.5419,
       "units": [
         {
           "bis_items": [
@@ -9853,7 +9853,7 @@
         },
         {
           "bis_items": [
-            "DA_GiantSlayer",
+            "DA_18_EmblemVanguard",
             "DA_Morellonomicon",
             "DA_VoidStaff"
           ],
@@ -9944,29 +9944,29 @@
           "weight": 1.0
         }
       ],
-      "variant_id": "metatft-426009__58c7942a",
-      "win_rate_posterior": 0.132
+      "variant_id": "metatft-426009__215df520",
+      "win_rate_posterior": 0.1318
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemBrawler",
-      "avg_place_posterior": 4.2931,
-      "avg_place_raw": 4.2929,
+      "avg_place_posterior": 4.294,
+      "avg_place_raw": 4.2938,
       "build_deltas_shrunk": {
         "DA_18_MasterYi_AD": {
-          "raw_delta": -0.113,
-          "shrunk_delta": -0.0513
+          "raw_delta": -0.115,
+          "shrunk_delta": -0.0522
         },
         "DA_18_Rengar": {
-          "raw_delta": -0.473,
-          "shrunk_delta": -0.2187
+          "raw_delta": -0.482,
+          "shrunk_delta": -0.2228
         },
         "DA_Nidalee18_AP": {
-          "raw_delta": -1.432,
-          "shrunk_delta": -0.1051
+          "raw_delta": -1.452,
+          "shrunk_delta": -0.1087
         },
         "DA_Vi18": {
-          "raw_delta": -0.976,
-          "shrunk_delta": -0.1982
+          "raw_delta": -0.987,
+          "shrunk_delta": -0.2022
         }
       },
       "carousel_priority": [
@@ -9978,7 +9978,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_adaptor_reroll_copy__5c193914",
       "core_signature_hash": "5a5425274d84d62c",
-      "count": 223837,
+      "count": 223674,
       "early_item_holder": "DA_18_MasterYi_AD",
       "early_units": [
         {
@@ -10012,23 +10012,23 @@
       "min_gold_floor": 30,
       "name_vi": "Master Yi Đấu Sĩ · Rengar",
       "place_probs_posterior": [
-        0.12721,
-        0.152944,
-        0.133859,
-        0.126816,
-        0.122433,
-        0.120585,
-        0.113693,
-        0.10246
+        0.127155,
+        0.152855,
+        0.133809,
+        0.126779,
+        0.12262,
+        0.120535,
+        0.113713,
+        0.102534
       ],
       "places_raw": [
-        28477,
-        34240,
-        29964,
-        28386,
-        27404,
-        26990,
-        25446,
+        28444,
+        34195,
+        29931,
+        28357,
+        27426,
+        26959,
+        25432,
         22930
       ],
       "preferred_augments": [
@@ -10047,7 +10047,7 @@
       "stock_catalog_jaccard": 0.8571,
       "stock_catalog_target_id": "META_Master_Yi_Thich_Ung",
       "tier": "A",
-      "top4_rate_posterior": 0.5408,
+      "top4_rate_posterior": 0.5406,
       "units": [
         {
           "bis_items": [
@@ -10141,31 +10141,31 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.2996,
-      "avg_place_raw": 4.2984,
+      "avg_place_posterior": 4.2993,
+      "avg_place_raw": 4.2981,
       "build_deltas_shrunk": {
         "DA_18_Morgana": {
-          "raw_delta": -1.238,
-          "shrunk_delta": -0.0192
+          "raw_delta": -1.256,
+          "shrunk_delta": -0.0195
         },
         "DA_18_Rammus": {
-          "raw_delta": -0.507,
-          "shrunk_delta": -0.0576
+          "raw_delta": -0.519,
+          "shrunk_delta": -0.0586
         },
         "DA_18_Teemo": {
-          "raw_delta": -0.875,
-          "shrunk_delta": -0.0603
+          "raw_delta": -0.838,
+          "shrunk_delta": -0.0584
         },
         "DA_Sentinel18": {
-          "raw_delta": -1.625,
-          "shrunk_delta": -0.0159
+          "raw_delta": -1.643,
+          "shrunk_delta": -0.0161
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426013__edf56f9a",
       "core_signature_hash": "ca7d3ab450812204",
-      "count": 40607,
+      "count": 40589,
       "early_item_holder": "DA_18_Sentry",
       "early_units": [
         {
@@ -10199,23 +10199,23 @@
       "min_gold_floor": 30,
       "name_vi": "Teemo Thuật Sĩ · Morgana",
       "place_probs_posterior": [
-        0.078043,
-        0.156796,
-        0.163636,
-        0.156927,
-        0.139613,
-        0.123918,
-        0.10079,
-        0.080277
+        0.078177,
+        0.156595,
+        0.163684,
+        0.157045,
+        0.139576,
+        0.123924,
+        0.100687,
+        0.080312
       ],
       "places_raw": [
-        3164,
-        6373,
-        6651,
-        6377,
-        5671,
-        5031,
-        4088,
+        3168,
+        6362,
+        6650,
+        6379,
+        5667,
+        5029,
+        4082,
         3252
       ],
       "preferred_augments": [
@@ -10234,7 +10234,7 @@
       "stock_catalog_jaccard": 0.6087,
       "stock_catalog_target_id": "META_Teemo_Tinh_Nghich",
       "tier": "A",
-      "top4_rate_posterior": 0.5554,
+      "top4_rate_posterior": 0.5555,
       "units": [
         {
           "bis_items": [
@@ -10334,35 +10334,35 @@
         }
       ],
       "variant_id": "metatft-426013__edf56f9a",
-      "win_rate_posterior": 0.078
+      "win_rate_posterior": 0.0782
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.3144,
-      "avg_place_raw": 4.3143,
+      "avg_place_posterior": 4.3143,
+      "avg_place_raw": 4.3141,
       "build_deltas_shrunk": {
         "DA_18_Ezreal": {
-          "raw_delta": -0.793,
-          "shrunk_delta": -0.2709
+          "raw_delta": -0.771,
+          "shrunk_delta": -0.2641
         },
         "DA_18_Kennen": {
-          "raw_delta": -0.979,
-          "shrunk_delta": -0.2208
+          "raw_delta": -0.967,
+          "shrunk_delta": -0.2178
         },
         "DA_18_Maokai": {
-          "raw_delta": -0.767,
-          "shrunk_delta": -0.3554
+          "raw_delta": -0.757,
+          "shrunk_delta": -0.3507
         },
         "DA_Draven18": {
-          "raw_delta": -0.639,
-          "shrunk_delta": -0.3039
+          "raw_delta": -0.641,
+          "shrunk_delta": -0.3049
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426011__a53772f4",
       "core_signature_hash": "d5a9c4d750ae8072",
-      "count": 391610,
+      "count": 391287,
       "early_item_holder": "DA_18_Veigar",
       "early_units": [
         {
@@ -10396,24 +10396,24 @@
       "min_gold_floor": 40,
       "name_vi": "Kennen Hỏa Ngục · Draven",
       "place_probs_posterior": [
-        0.205127,
-        0.109557,
-        0.096424,
-        0.100797,
-        0.109943,
-        0.121913,
-        0.133379,
-        0.12286
+        0.205163,
+        0.109609,
+        0.096368,
+        0.100727,
+        0.10997,
+        0.121942,
+        0.133395,
+        0.122826
       ],
       "places_raw": [
-        80345,
-        42902,
-        37756,
-        39469,
-        43052,
-        47741,
-        52233,
-        48112
+        80293,
+        42887,
+        37703,
+        39409,
+        43027,
+        47713,
+        52196,
+        48059
       ],
       "preferred_augments": [
         "DA_18_ElderwoodTraitAugment",
@@ -10541,35 +10541,35 @@
         }
       ],
       "variant_id": "metatft-426011__a53772f4",
-      "win_rate_posterior": 0.2051
+      "win_rate_posterior": 0.2052
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemDefender",
-      "avg_place_posterior": 4.3169,
-      "avg_place_raw": 4.3155,
+      "avg_place_posterior": 4.3171,
+      "avg_place_raw": 4.3158,
       "build_deltas_shrunk": {
         "DA_18_Cassiopeia": {
-          "raw_delta": -1.234,
-          "shrunk_delta": -0.0349
+          "raw_delta": -0.402,
+          "shrunk_delta": -0.1274
         },
         "DA_18_Rammus": {
-          "raw_delta": -1.372,
-          "shrunk_delta": -0.0496
+          "raw_delta": -1.406,
+          "shrunk_delta": -0.0497
         },
         "DA_18_Rengar": {
-          "raw_delta": -0.267,
-          "shrunk_delta": -0.1062
+          "raw_delta": -0.274,
+          "shrunk_delta": -0.1089
         },
         "DA_Fiddlesticks18": {
-          "raw_delta": -0.797,
-          "shrunk_delta": -0.0336
+          "raw_delta": -0.962,
+          "shrunk_delta": -0.0264
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426000__5f80f968",
       "core_signature_hash": "8a36c0c1d3370811",
-      "count": 32960,
+      "count": 32956,
       "early_item_holder": "DA_18_Rengar",
       "early_units": [
         {
@@ -10603,24 +10603,24 @@
       "min_gold_floor": 30,
       "name_vi": "Cassiopeia Vệ Quân",
       "place_probs_posterior": [
-        0.1201,
-        0.146923,
-        0.135988,
-        0.134281,
-        0.12855,
-        0.123181,
-        0.111803,
-        0.099174
+        0.119962,
+        0.147273,
+        0.135974,
+        0.134056,
+        0.128324,
+        0.123257,
+        0.111907,
+        0.099247
       ],
       "places_raw": [
-        3960,
-        4847,
-        4484,
-        4427,
-        4237,
-        4059,
-        3682,
-        3264
+        3955,
+        4858,
+        4483,
+        4419,
+        4229,
+        4061,
+        3685,
+        3266
       ],
       "preferred_augments": [
         "DA_18_FloraFatalisAugment",
@@ -10642,9 +10642,9 @@
       "units": [
         {
           "bis_items": [
-            "DA_18_EmblemFloraFatalisAugment",
             "DA_ArchangelsStaff",
-            "DA_HextechGunblade"
+            "DA_HextechGunblade",
+            "DA_SpearOfShojin"
           ],
           "id": "DA_18_Cassiopeia",
           "is_core": true,
@@ -10694,9 +10694,9 @@
         },
         {
           "bis_items": [
-            "DA_Evenshroud",
-            "DA_IonicSpark",
-            "DA_SunfireCape"
+            "DA_AdaptiveHelm",
+            "DA_Crownguard",
+            "DA_TitansResolve"
           ],
           "id": "DA_Fiddlesticks18",
           "is_core": true,
@@ -10728,28 +10728,28 @@
         }
       ],
       "variant_id": "metatft-426000__5f80f968",
-      "win_rate_posterior": 0.1201
+      "win_rate_posterior": 0.12
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.3263,
-      "avg_place_raw": 4.3262,
+      "avg_place_posterior": 4.3264,
+      "avg_place_raw": 4.3263,
       "build_deltas_shrunk": {
         "DA_18_Aphelios": {
-          "raw_delta": -1.543,
-          "shrunk_delta": -0.1254
+          "raw_delta": -1.162,
+          "shrunk_delta": -0.2032
         },
         "DA_18_Kayle": {
-          "raw_delta": -0.485,
-          "shrunk_delta": -0.2116
+          "raw_delta": -0.489,
+          "shrunk_delta": -0.2134
         },
         "DA_18_Sejuani": {
-          "raw_delta": -0.456,
-          "shrunk_delta": -0.1993
+          "raw_delta": -0.453,
+          "shrunk_delta": -0.198
         },
         "DA_18_Varus": {
-          "raw_delta": -0.788,
-          "shrunk_delta": -0.1641
+          "raw_delta": -0.786,
+          "shrunk_delta": -0.1634
         }
       },
       "carousel_priority": [
@@ -10761,7 +10761,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_eclipse_kayle__18303320",
       "core_signature_hash": "afda9d0337932576",
-      "count": 516120,
+      "count": 515965,
       "early_item_holder": "DA_18_Kayle",
       "early_units": [
         {
@@ -10795,24 +10795,24 @@
       "min_gold_floor": 30,
       "name_vi": "Kayle Liên Kích",
       "place_probs_posterior": [
-        0.134386,
-        0.138853,
-        0.131014,
-        0.127695,
-        0.123913,
-        0.122146,
-        0.118017,
-        0.103976
+        0.134372,
+        0.138883,
+        0.130898,
+        0.127745,
+        0.123967,
+        0.12217,
+        0.118018,
+        0.103947
       ],
       "places_raw": [
-        69363,
-        71668,
-        67620,
-        65906,
-        63953,
-        63041,
-        60909,
-        53660
+        69335,
+        71662,
+        67540,
+        65912,
+        63962,
+        63034,
+        60891,
+        53629
       ],
       "preferred_augments": [
         "DA_18_SolarTraitAugment",
@@ -10930,24 +10930,24 @@
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFae",
-      "avg_place_posterior": 4.3367,
-      "avg_place_raw": 4.3364,
+      "avg_place_posterior": 4.3372,
+      "avg_place_raw": 4.3369,
       "build_deltas_shrunk": {
         "DA_18_Lillia": {
-          "raw_delta": -1.264,
-          "shrunk_delta": -0.1053
+          "raw_delta": -1.311,
+          "shrunk_delta": -0.1083
         },
         "DA_18_Rammus": {
-          "raw_delta": -0.607,
-          "shrunk_delta": -0.2221
+          "raw_delta": -0.59,
+          "shrunk_delta": -0.216
         },
         "DA_18_Sivir": {
-          "raw_delta": -1.015,
-          "shrunk_delta": -0.3455
+          "raw_delta": -1.007,
+          "shrunk_delta": -0.3429
         },
         "DA_18_Tristana": {
-          "raw_delta": -0.441,
-          "shrunk_delta": -0.1872
+          "raw_delta": -0.444,
+          "shrunk_delta": -0.1885
         }
       },
       "carousel_priority": [
@@ -10959,7 +10959,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_sprykin_trist__cb39c226",
       "core_signature_hash": "cf3d46ed4213e207",
-      "count": 153397,
+      "count": 153261,
       "early_item_holder": "DA_18_Xayah",
       "early_units": [
         {
@@ -10993,24 +10993,24 @@
       "min_gold_floor": 30,
       "name_vi": "Tristana Tiên Linh",
       "place_probs_posterior": [
-        0.136411,
-        0.130714,
-        0.130524,
-        0.131276,
-        0.127748,
-        0.123151,
-        0.116855,
-        0.103321
+        0.136426,
+        0.130713,
+        0.130392,
+        0.131236,
+        0.127835,
+        0.123098,
+        0.116933,
+        0.103367
       ],
       "places_raw": [
-        20929,
-        20053,
-        20023,
-        20138,
-        19596,
-        18890,
-        17923,
-        15845
+        20913,
+        20035,
+        19985,
+        20114,
+        19592,
+        18865,
+        17919,
+        15838
       ],
       "preferred_augments": [
         "DA_URF",
@@ -11028,7 +11028,7 @@
       "stock_catalog_jaccard": 0.8421,
       "stock_catalog_target_id": "META_Tristana_Tien_Linh",
       "tier": "A",
-      "top4_rate_posterior": 0.5289,
+      "top4_rate_posterior": 0.5288,
       "units": [
         {
           "bis_items": [
@@ -11122,20 +11122,20 @@
       "avg_place_raw": 4.3432,
       "build_deltas_shrunk": {
         "DA_18_Ahri": {
-          "raw_delta": -0.918,
-          "shrunk_delta": -0.1086
+          "raw_delta": -0.876,
+          "shrunk_delta": -0.1042
         },
         "DA_18_Ezreal": {
-          "raw_delta": -0.591,
-          "shrunk_delta": -0.1722
+          "raw_delta": -0.603,
+          "shrunk_delta": -0.1756
         },
         "DA_18_Sett": {
-          "raw_delta": -1.137,
-          "shrunk_delta": -0.0563
+          "raw_delta": -1.247,
+          "shrunk_delta": -0.0598
         },
         "DA_18_Soraka": {
-          "raw_delta": -1.0,
-          "shrunk_delta": -0.0798
+          "raw_delta": -0.948,
+          "shrunk_delta": -0.0777
         }
       },
       "carousel_priority": [
@@ -11147,7 +11147,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_woodblossom__0f368eb4",
       "core_signature_hash": "3e3fcee9aff9849e",
-      "count": 59296,
+      "count": 59232,
       "early_item_holder": "DA_18_Xayah",
       "early_units": [
         {
@@ -11181,24 +11181,24 @@
       "min_gold_floor": 30,
       "name_vi": "Ahri Đao Phủ",
       "place_probs_posterior": [
-        0.102943,
-        0.13701,
-        0.150615,
-        0.145846,
-        0.138785,
-        0.125148,
-        0.110332,
-        0.089321
+        0.103006,
+        0.136905,
+        0.150676,
+        0.145868,
+        0.138614,
+        0.12535,
+        0.110215,
+        0.089366
       ],
       "places_raw": [
-        6103,
-        8127,
-        8935,
-        8651,
-        8231,
-        7420,
-        6539,
-        5290
+        6100,
+        8112,
+        8929,
+        8643,
+        8212,
+        7424,
+        6525,
+        5287
       ],
       "preferred_augments": [
         "DA_18_ElderwoodTraitAugment",
@@ -11216,7 +11216,7 @@
       "stock_catalog_jaccard": 1.0,
       "stock_catalog_target_id": "META_Ahri_Thuc_Vat",
       "tier": "A",
-      "top4_rate_posterior": 0.5364,
+      "top4_rate_posterior": 0.5365,
       "units": [
         {
           "bis_items": [
@@ -11315,28 +11315,28 @@
         }
       ],
       "variant_id": "set-18-woodblossom__0f368eb4",
-      "win_rate_posterior": 0.1029
+      "win_rate_posterior": 0.103
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.3487,
-      "avg_place_raw": 4.348,
+      "avg_place_posterior": 4.3486,
+      "avg_place_raw": 4.3478,
       "build_deltas_shrunk": {
         "DA_18_Malphite": {
-          "raw_delta": -0.428,
-          "shrunk_delta": -0.1486
+          "raw_delta": -0.426,
+          "shrunk_delta": -0.1474
         },
         "DA_18_Sivir": {
-          "raw_delta": -0.58,
-          "shrunk_delta": -0.1841
+          "raw_delta": -0.576,
+          "shrunk_delta": -0.1831
         },
         "DA_Nidalee18_AP": {
           "raw_delta": -0.8,
-          "shrunk_delta": -0.203
+          "shrunk_delta": -0.2028
         },
         "DA_Sentinel18": {
-          "raw_delta": -1.21,
-          "shrunk_delta": -0.0752
+          "raw_delta": -1.181,
+          "shrunk_delta": -0.0734
         }
       },
       "carousel_priority": [
@@ -11348,7 +11348,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_invoker_nidalee_copy__3625e0e3",
       "core_signature_hash": "fd101d69354ca5c8",
-      "count": 51902,
+      "count": 51846,
       "early_item_holder": "DA_Cinderling18",
       "early_units": [
         {
@@ -11382,24 +11382,24 @@
       "min_gold_floor": 30,
       "name_vi": "Sivir Nguyên Sinh · Nidalee",
       "place_probs_posterior": [
-        0.109037,
-        0.139393,
-        0.147573,
-        0.142953,
-        0.130356,
-        0.119622,
-        0.111653,
-        0.099413
+        0.109154,
+        0.139255,
+        0.147578,
+        0.142991,
+        0.1304,
+        0.119482,
+        0.111812,
+        0.099328
       ],
       "places_raw": [
         5659,
-        7238,
-        7663,
-        7422,
-        6766,
-        6207,
-        5792,
-        5155
+        7223,
+        7655,
+        7416,
+        6761,
+        6193,
+        5794,
+        5145
       ],
       "preferred_augments": [
         "DA_18_BigGrabBag",
@@ -11513,28 +11513,28 @@
         }
       ],
       "variant_id": "set-18-invoker-nidalee-copy__3625e0e3",
-      "win_rate_posterior": 0.109
+      "win_rate_posterior": 0.1092
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemVanguard",
-      "avg_place_posterior": 4.3596,
-      "avg_place_raw": 4.3576,
+      "avg_place_posterior": 4.359,
+      "avg_place_raw": 4.357,
       "build_deltas_shrunk": {
         "DA_18_Aphelios": {
-          "raw_delta": -1.475,
-          "shrunk_delta": -0.027
+          "raw_delta": -1.48,
+          "shrunk_delta": -0.0271
         },
         "DA_Amumu18": {
-          "raw_delta": -0.983,
-          "shrunk_delta": -0.0189
+          "raw_delta": -0.848,
+          "shrunk_delta": -0.0155
         },
         "DA_Brambleback18": {
-          "raw_delta": -0.988,
-          "shrunk_delta": -0.0288
+          "raw_delta": -1.004,
+          "shrunk_delta": -0.0284
         },
         "DA_Sentinel18": {
-          "raw_delta": -1.166,
-          "shrunk_delta": -0.017
+          "raw_delta": -1.066,
+          "shrunk_delta": -0.0145
         }
       },
       "carousel_priority": [
@@ -11546,7 +11546,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_aphelios_rapidfire__ad5607f4",
       "core_signature_hash": "32903d1e0d43ed74",
-      "count": 19870,
+      "count": 19872,
       "early_item_holder": "DA_18_Varus",
       "early_units": [
         {
@@ -11580,24 +11580,24 @@
       "min_gold_floor": 30,
       "name_vi": "Aphelios Tiên Phong",
       "place_probs_posterior": [
-        0.081809,
-        0.135201,
-        0.163653,
-        0.156686,
-        0.146959,
-        0.13274,
-        0.105187,
-        0.077765
+        0.081802,
+        0.135087,
+        0.163786,
+        0.15672,
+        0.146944,
+        0.132976,
+        0.105277,
+        0.077408
       ],
       "places_raw": [
         1621,
-        2689,
-        3258,
-        3118,
+        2687,
+        3261,
+        3119,
         2923,
-        2638,
-        2086,
-        1537
+        2643,
+        2088,
+        1530
       ],
       "preferred_augments": [
         "DA_Swordsmith",
@@ -11615,7 +11615,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.5373,
+      "top4_rate_posterior": 0.5374,
       "units": [
         {
           "bis_items": [
@@ -11719,24 +11719,24 @@
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemInvoker",
-      "avg_place_posterior": 4.3816,
-      "avg_place_raw": 4.3814,
+      "avg_place_posterior": 4.3817,
+      "avg_place_raw": 4.3815,
       "build_deltas_shrunk": {
         "DA_18_Ahri": {
-          "raw_delta": -0.354,
-          "shrunk_delta": -0.153
+          "raw_delta": -0.363,
+          "shrunk_delta": -0.1569
         },
         "DA_18_Morgana": {
-          "raw_delta": -0.682,
-          "shrunk_delta": -0.2631
+          "raw_delta": -0.66,
+          "shrunk_delta": -0.2545
         },
         "DA_18_Sett": {
-          "raw_delta": -0.479,
-          "shrunk_delta": -0.1747
+          "raw_delta": -0.476,
+          "shrunk_delta": -0.1735
         },
         "DA_Sentinel18": {
-          "raw_delta": -1.032,
-          "shrunk_delta": -0.2546
+          "raw_delta": -1.051,
+          "shrunk_delta": -0.2593
         }
       },
       "carousel_priority": [
@@ -11748,7 +11748,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_ahri_morgana__5d368ba3",
       "core_signature_hash": "486aefd113efdd12",
-      "count": 134123,
+      "count": 133908,
       "early_item_holder": "DA_Karma18",
       "early_units": [
         {
@@ -11782,24 +11782,24 @@
       "min_gold_floor": 30,
       "name_vi": "Ahri Thuật Sĩ",
       "place_probs_posterior": [
-        0.122501,
-        0.125958,
-        0.13995,
-        0.138077,
-        0.131346,
-        0.121168,
-        0.116693,
-        0.104307
+        0.122451,
+        0.126026,
+        0.139921,
+        0.138,
+        0.131445,
+        0.121228,
+        0.116567,
+        0.104362
       ],
       "places_raw": [
-        16432,
-        16895,
-        18773,
-        18521,
-        17617,
-        16250,
-        15649,
-        13986
+        16399,
+        16877,
+        18739,
+        18481,
+        17602,
+        16232,
+        15607,
+        13971
       ],
       "preferred_augments": [
         "DA_JeweledLotus_I",
@@ -11817,7 +11817,7 @@
       "stock_catalog_jaccard": 1.0,
       "stock_catalog_target_id": "META_Ahri_Thuat_Si",
       "tier": "A",
-      "top4_rate_posterior": 0.5265,
+      "top4_rate_posterior": 0.5264,
       "units": [
         {
           "bis_items": [
@@ -11915,32 +11915,230 @@
       "win_rate_posterior": 0.1225
     },
     {
-      "activation_emblem_or_augment": null,
+      "activation_emblem_or_augment": "DA_18_EmblemInferno",
       "avg_place_posterior": 4.3925,
-      "avg_place_raw": 4.392,
+      "avg_place_raw": 4.3923,
       "build_deltas_shrunk": {
-        "DA_18_Maokai": {
-          "raw_delta": -1.483,
-          "shrunk_delta": -0.2927
+        "DA_18_Ashe": {
+          "raw_delta": -1.179,
+          "shrunk_delta": -0.4831
         },
-        "DA_18_Zyra": {
-          "raw_delta": -0.58,
-          "shrunk_delta": -0.2329
+        "DA_18_Maokai": {
+          "raw_delta": -0.91,
+          "shrunk_delta": -0.332
+        },
+        "DA_18_Sivir": {
+          "raw_delta": -0.565,
+          "shrunk_delta": -0.2167
         },
         "DA_Amumu18": {
-          "raw_delta": -0.936,
-          "shrunk_delta": -0.078
+          "raw_delta": -0.47,
+          "shrunk_delta": -0.1819
+        }
+      },
+      "carousel_priority": [
+        "DA_InfinityEdge",
+        "DA_WarmogsArmor",
+        "DA_Component_RecurveBow",
+        "DA_Component_BFSword"
+      ],
+      "catalog_jaccard": 1.0,
+      "catalog_target_id": "META_V2_set_18_ashe_juggernauts__78d81693",
+      "core_signature_hash": "e5e2610c4a9efe42",
+      "count": 190865,
+      "early_item_holder": "DA_18_Yunara",
+      "early_units": [
+        {
+          "id": "DA_Karma18",
+          "ue5_col": 0,
+          "ue5_row": 0,
+          "ue5_slot": 0
+        },
+        {
+          "id": "DA_18_Rakan",
+          "ue5_col": 3,
+          "ue5_row": 3,
+          "ue5_slot": 24
+        },
+        {
+          "id": "DA_18_Yorick",
+          "ue5_col": 2,
+          "ue5_row": 3,
+          "ue5_slot": 23
+        },
+        {
+          "id": "DA_18_Yunara",
+          "ue5_col": 6,
+          "ue5_row": 0,
+          "ue5_slot": 6
+        }
+      ],
+      "has_stats": true,
+      "levelling_style": "Fast 9",
+      "max_level_target": 9,
+      "min_gold_floor": 40,
+      "name_vi": "Ashe Hỏa Ngục · Sivir",
+      "place_probs_posterior": [
+        0.160679,
+        0.119304,
+        0.113765,
+        0.116243,
+        0.118396,
+        0.125092,
+        0.127737,
+        0.118784
+      ],
+      "places_raw": [
+        30676,
+        22771,
+        21712,
+        22185,
+        22596,
+        23875,
+        24380,
+        22670
+      ],
+      "preferred_augments": [
+        "DA_BlackthornTraitAugment",
+        "DA_18_BigGrabBag",
+        "DA_CyberneticUplink_Gold",
+        "DA_CommerceCore",
+        "DA_SpreadingRoots",
+        "DA_TheTraitTree"
+      ],
+      "primary_carry": "DA_18_Ashe",
+      "roll_level": 9,
+      "roll_timing_stage": "4-5",
+      "secondary_carry": "DA_18_Sivir",
+      "source_kind": "merged",
+      "stock_catalog_jaccard": 0.0,
+      "stock_catalog_target_id": null,
+      "tier": "A",
+      "top4_rate_posterior": 0.51,
+      "units": [
+        {
+          "bis_items": [
+            "DA_SpearOfShojin",
+            "DA_LastWhisper",
+            "DA_RedBuff"
+          ],
+          "id": "DA_18_Ashe",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 6,
+          "ue5_row": 0,
+          "ue5_slot": 6,
+          "weight": 10.0
+        },
+        {
+          "bis_items": [
+            "DA_InfinityEdge",
+            "DA_StrikersFlail",
+            "DA_SpearOfShojin"
+          ],
+          "id": "DA_18_Sivir",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 4,
+          "ue5_row": 0,
+          "ue5_slot": 4,
+          "weight": 4.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_18_Ivern",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 0,
+          "ue5_row": 0,
+          "ue5_slot": 0,
+          "weight": 5.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_18_Maokai",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 4,
+          "ue5_row": 3,
+          "ue5_slot": 25,
+          "weight": 5.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_Taric18",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 1,
+          "ue5_row": 3,
+          "ue5_slot": 22,
+          "weight": 5.0
+        },
+        {
+          "bis_items": [
+            "DA_WarmogsArmor",
+            "DA_BrambleVest",
+            "DA_DragonsClaw"
+          ],
+          "id": "DA_Amumu18",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 5,
+          "ue5_row": 3,
+          "ue5_slot": 26,
+          "weight": 4.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_Vi18",
+          "is_core": false,
+          "star_target": 2,
+          "ue5_col": 3,
+          "ue5_row": 3,
+          "ue5_slot": 24,
+          "weight": 3.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_18_Rakan",
+          "is_core": false,
+          "star_target": 2,
+          "ue5_col": 2,
+          "ue5_row": 3,
+          "ue5_slot": 23,
+          "weight": 1.0
+        }
+      ],
+      "variant_id": "set-18-ashe-juggernauts__78d81693",
+      "win_rate_posterior": 0.1607
+    },
+    {
+      "activation_emblem_or_augment": null,
+      "avg_place_posterior": 4.393,
+      "avg_place_raw": 4.3925,
+      "build_deltas_shrunk": {
+        "DA_18_Maokai": {
+          "raw_delta": -1.497,
+          "shrunk_delta": -0.296
+        },
+        "DA_18_Zyra": {
+          "raw_delta": -0.576,
+          "shrunk_delta": -0.2309
+        },
+        "DA_Amumu18": {
+          "raw_delta": -0.9,
+          "shrunk_delta": -0.0737
         },
         "DA_Nidalee18_AP": {
-          "raw_delta": -0.624,
-          "shrunk_delta": -0.1907
+          "raw_delta": -0.631,
+          "shrunk_delta": -0.193
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426015__3fbfff5e",
       "core_signature_hash": "31ae76dc12805555",
-      "count": 68747,
+      "count": 68749,
       "early_item_holder": "DA_Gromp18_AP",
       "early_units": [
         {
@@ -11974,24 +12172,24 @@
       "min_gold_floor": 30,
       "name_vi": "Zyra Triệu Hồi · Nidalee",
       "place_probs_posterior": [
-        0.114555,
-        0.125489,
-        0.141146,
-        0.141472,
-        0.135278,
-        0.128619,
-        0.117984,
-        0.095457
+        0.114552,
+        0.1255,
+        0.141055,
+        0.141381,
+        0.135288,
+        0.128761,
+        0.117951,
+        0.095512
       ],
       "places_raw": [
         7876,
-        8628,
-        9706,
-        9728,
-        9301,
-        8842,
-        8109,
-        6557
+        8629,
+        9700,
+        9722,
+        9302,
+        8852,
+        8107,
+        6561
       ],
       "preferred_augments": [
         "DA_18_PrimalAugmentPlus_Nidalee",
@@ -12009,7 +12207,7 @@
       "stock_catalog_jaccard": 0.7727,
       "stock_catalog_target_id": "META_Zyra_Dung_Si",
       "tier": "A",
-      "top4_rate_posterior": 0.5227,
+      "top4_rate_posterior": 0.5225,
       "units": [
         {
           "bis_items": [
@@ -12108,223 +12306,25 @@
       "win_rate_posterior": 0.1146
     },
     {
-      "activation_emblem_or_augment": "DA_18_EmblemInferno",
-      "avg_place_posterior": 4.394,
-      "avg_place_raw": 4.3938,
-      "build_deltas_shrunk": {
-        "DA_18_Ashe": {
-          "raw_delta": -1.176,
-          "shrunk_delta": -0.482
-        },
-        "DA_18_Maokai": {
-          "raw_delta": -0.894,
-          "shrunk_delta": -0.3261
-        },
-        "DA_18_Sivir": {
-          "raw_delta": -0.561,
-          "shrunk_delta": -0.2154
-        },
-        "DA_Amumu18": {
-          "raw_delta": -0.477,
-          "shrunk_delta": -0.1848
-        }
-      },
-      "carousel_priority": [
-        "DA_InfinityEdge",
-        "DA_WarmogsArmor",
-        "DA_Component_RecurveBow",
-        "DA_Component_BFSword"
-      ],
-      "catalog_jaccard": 1.0,
-      "catalog_target_id": "META_V2_set_18_ashe_juggernauts__78d81693",
-      "core_signature_hash": "e5e2610c4a9efe42",
-      "count": 191004,
-      "early_item_holder": "DA_18_Yunara",
-      "early_units": [
-        {
-          "id": "DA_Karma18",
-          "ue5_col": 0,
-          "ue5_row": 0,
-          "ue5_slot": 0
-        },
-        {
-          "id": "DA_18_Rakan",
-          "ue5_col": 3,
-          "ue5_row": 3,
-          "ue5_slot": 24
-        },
-        {
-          "id": "DA_18_Yorick",
-          "ue5_col": 2,
-          "ue5_row": 3,
-          "ue5_slot": 23
-        },
-        {
-          "id": "DA_18_Yunara",
-          "ue5_col": 6,
-          "ue5_row": 0,
-          "ue5_slot": 6
-        }
-      ],
-      "has_stats": true,
-      "levelling_style": "Fast 9",
-      "max_level_target": 9,
-      "min_gold_floor": 40,
-      "name_vi": "Ashe Hỏa Ngục · Sivir",
-      "place_probs_posterior": [
-        0.16064,
-        0.119181,
-        0.113729,
-        0.116086,
-        0.118624,
-        0.124939,
-        0.127743,
-        0.119058
-      ],
-      "places_raw": [
-        30691,
-        22764,
-        21721,
-        22171,
-        22656,
-        23863,
-        24399,
-        22739
-      ],
-      "preferred_augments": [
-        "DA_BlackthornTraitAugment",
-        "DA_18_BigGrabBag",
-        "DA_CyberneticUplink_Gold",
-        "DA_CommerceCore",
-        "DA_SpreadingRoots",
-        "DA_TheTraitTree"
-      ],
-      "primary_carry": "DA_18_Ashe",
-      "roll_level": 9,
-      "roll_timing_stage": "4-5",
-      "secondary_carry": "DA_18_Sivir",
-      "source_kind": "merged",
-      "stock_catalog_jaccard": 0.0,
-      "stock_catalog_target_id": null,
-      "tier": "A",
-      "top4_rate_posterior": 0.5096,
-      "units": [
-        {
-          "bis_items": [
-            "DA_SpearOfShojin",
-            "DA_LastWhisper",
-            "DA_RedBuff"
-          ],
-          "id": "DA_18_Ashe",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 6,
-          "ue5_row": 0,
-          "ue5_slot": 6,
-          "weight": 10.0
-        },
-        {
-          "bis_items": [
-            "DA_InfinityEdge",
-            "DA_StrikersFlail",
-            "DA_SpearOfShojin"
-          ],
-          "id": "DA_18_Sivir",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 4,
-          "ue5_row": 0,
-          "ue5_slot": 4,
-          "weight": 4.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_18_Ivern",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 0,
-          "ue5_row": 0,
-          "ue5_slot": 0,
-          "weight": 5.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_18_Maokai",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 4,
-          "ue5_row": 3,
-          "ue5_slot": 25,
-          "weight": 5.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_Taric18",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 1,
-          "ue5_row": 3,
-          "ue5_slot": 22,
-          "weight": 5.0
-        },
-        {
-          "bis_items": [
-            "DA_WarmogsArmor",
-            "DA_BrambleVest",
-            "DA_DragonsClaw"
-          ],
-          "id": "DA_Amumu18",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 5,
-          "ue5_row": 3,
-          "ue5_slot": 26,
-          "weight": 4.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_Vi18",
-          "is_core": false,
-          "star_target": 2,
-          "ue5_col": 3,
-          "ue5_row": 3,
-          "ue5_slot": 24,
-          "weight": 3.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_18_Rakan",
-          "is_core": false,
-          "star_target": 2,
-          "ue5_col": 2,
-          "ue5_row": 3,
-          "ue5_slot": 23,
-          "weight": 1.0
-        }
-      ],
-      "variant_id": "set-18-ashe-juggernauts__78d81693",
-      "win_rate_posterior": 0.1606
-    },
-    {
       "activation_emblem_or_augment": "DA_18_EmblemExecutioner",
-      "avg_place_posterior": 4.4085,
-      "avg_place_raw": 4.4082,
+      "avg_place_posterior": 4.4081,
+      "avg_place_raw": 4.4078,
       "build_deltas_shrunk": {
         "DA_18_Malphite": {
-          "raw_delta": -0.481,
-          "shrunk_delta": -0.1983
+          "raw_delta": -0.487,
+          "shrunk_delta": -0.2008
         },
         "DA_18_Soraka": {
-          "raw_delta": -0.606,
-          "shrunk_delta": -0.1825
+          "raw_delta": -0.62,
+          "shrunk_delta": -0.1866
         },
         "DA_18_Zyra": {
           "raw_delta": -0.665,
-          "shrunk_delta": -0.2235
+          "shrunk_delta": -0.2237
         },
         "DA_Amumu18": {
-          "raw_delta": -0.531,
-          "shrunk_delta": -0.0246
+          "raw_delta": -0.498,
+          "shrunk_delta": -0.0376
         }
       },
       "carousel_priority": [
@@ -12336,7 +12336,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_soraka_flex__4e13a9c1",
       "core_signature_hash": "9577261c9fbebf22",
-      "count": 104134,
+      "count": 103985,
       "early_item_holder": "DA_Karma18",
       "early_units": [
         {
@@ -12370,24 +12370,24 @@
       "min_gold_floor": 30,
       "name_vi": "Soraka Đao Phủ",
       "place_probs_posterior": [
-        0.100194,
-        0.132568,
-        0.147295,
-        0.146522,
-        0.136121,
-        0.124377,
-        0.115078,
-        0.097845
+        0.100137,
+        0.132585,
+        0.14739,
+        0.146559,
+        0.136219,
+        0.124286,
+        0.114993,
+        0.097831
       ],
       "places_raw": [
-        10432,
-        13807,
-        15342,
-        15261,
-        14176,
-        12951,
-        11981,
-        10184
+        10411,
+        13789,
+        15330,
+        15243,
+        14166,
+        12923,
+        11955,
+        10168
       ],
       "preferred_augments": [
         "DA_BlackthornTraitAugment",
@@ -12405,7 +12405,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.5266,
+      "top4_rate_posterior": 0.5267,
       "units": [
         {
           "bis_items": [
@@ -12501,35 +12501,35 @@
         }
       ],
       "variant_id": "set-18-soraka-flex__4e13a9c1",
-      "win_rate_posterior": 0.1002
+      "win_rate_posterior": 0.1001
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.4347,
-      "avg_place_raw": 4.4344,
+      "avg_place_posterior": 4.4348,
+      "avg_place_raw": 4.4346,
       "build_deltas_shrunk": {
         "DA_18_Ahri": {
-          "raw_delta": -0.217,
-          "shrunk_delta": -0.1
+          "raw_delta": -0.222,
+          "shrunk_delta": -0.1023
         },
         "DA_18_Lillia": {
-          "raw_delta": -1.428,
-          "shrunk_delta": -0.0602
+          "raw_delta": -1.451,
+          "shrunk_delta": -0.0695
         },
         "DA_18_Sett": {
-          "raw_delta": -0.464,
-          "shrunk_delta": -0.1615
+          "raw_delta": -0.484,
+          "shrunk_delta": -0.168
         },
         "DA_18_Zyra": {
-          "raw_delta": -0.548,
-          "shrunk_delta": -0.2171
+          "raw_delta": -0.553,
+          "shrunk_delta": -0.2189
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426020__da47dec4",
       "core_signature_hash": "cdd008c76bf6e606",
-      "count": 107814,
+      "count": 107573,
       "early_item_holder": "DA_Karma18",
       "early_units": [
         {
@@ -12563,24 +12563,24 @@
       "min_gold_floor": 30,
       "name_vi": "Ahri Hoa Linh · Zyra",
       "place_probs_posterior": [
-        0.112006,
-        0.129634,
-        0.139135,
-        0.137731,
-        0.129842,
-        0.124185,
-        0.118972,
-        0.108495
+        0.111857,
+        0.129803,
+        0.139149,
+        0.137696,
+        0.129919,
+        0.124017,
+        0.119053,
+        0.108506
       ],
       "places_raw": [
-        12076,
-        13978,
-        15003,
-        14851,
-        13999,
-        13388,
-        12825,
-        11694
+        12033,
+        13965,
+        14971,
+        14814,
+        13976,
+        13340,
+        12805,
+        11669
       ],
       "preferred_augments": [
         "DA_Augment_PatientStudy",
@@ -12631,8 +12631,8 @@
         {
           "bis_items": [
             "DA_AdaptiveHelm",
-            "DA_Crownguard",
-            "DA_ProtectorsVow"
+            "DA_ProtectorsVow",
+            "DA_SpiritVisage"
           ],
           "id": "DA_18_Lillia",
           "is_core": true,
@@ -12698,35 +12698,35 @@
         }
       ],
       "variant_id": "metatft-426020__da47dec4",
-      "win_rate_posterior": 0.112
+      "win_rate_posterior": 0.1119
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.4556,
-      "avg_place_raw": 4.4555,
+      "avg_place_posterior": 4.4551,
+      "avg_place_raw": 4.455,
       "build_deltas_shrunk": {
         "DA_18_Ahri": {
-          "raw_delta": -0.616,
-          "shrunk_delta": -0.1338
+          "raw_delta": -0.636,
+          "shrunk_delta": -0.1387
         },
         "DA_18_Ashe": {
-          "raw_delta": -1.263,
-          "shrunk_delta": -0.4344
+          "raw_delta": -1.268,
+          "shrunk_delta": -0.4361
         },
         "DA_18_Sett": {
-          "raw_delta": -0.507,
-          "shrunk_delta": -0.1969
+          "raw_delta": -0.517,
+          "shrunk_delta": -0.2004
         },
         "DA_Lux18_Base": {
-          "raw_delta": -1.256,
-          "shrunk_delta": -0.1832
+          "raw_delta": -1.261,
+          "shrunk_delta": -0.1871
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426038__63d0614b",
       "core_signature_hash": "2bdf6953fc08c62d",
-      "count": 351221,
+      "count": 351040,
       "early_item_holder": "DA_18_Yunara",
       "early_units": [
         {
@@ -12760,24 +12760,24 @@
       "min_gold_floor": 40,
       "name_vi": "Ashe Hoa Linh · Ahri",
       "place_probs_posterior": [
-        0.123735,
-        0.115917,
-        0.12765,
-        0.135242,
-        0.137641,
-        0.133108,
-        0.12444,
-        0.102267
+        0.123655,
+        0.115994,
+        0.127779,
+        0.135354,
+        0.137485,
+        0.13306,
+        0.12449,
+        0.102183
       ],
       "places_raw": [
-        43460,
-        40712,
-        44834,
-        47501,
-        48344,
-        46751,
-        43705,
-        35914
+        43410,
+        40718,
+        44856,
+        47516,
+        48264,
+        46710,
+        43700,
+        35866
       ],
       "preferred_augments": [
         "DA_18_BlossomTraitAugment",
@@ -12795,7 +12795,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.5025,
+      "top4_rate_posterior": 0.5028,
       "units": [
         {
           "bis_items": [
@@ -12905,23 +12905,23 @@
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemHunter",
-      "avg_place_posterior": 4.4633,
-      "avg_place_raw": 4.4627,
+      "avg_place_posterior": 4.463,
+      "avg_place_raw": 4.4624,
       "build_deltas_shrunk": {
         "DA_18_Sivir": {
-          "raw_delta": -0.84,
-          "shrunk_delta": -0.1139
+          "raw_delta": -0.848,
+          "shrunk_delta": -0.1154
         },
         "DA_KogMaw18_AD": {
-          "raw_delta": -1.315,
+          "raw_delta": -1.313,
           "shrunk_delta": -0.0228
         },
         "DA_Nidalee18_AP": {
-          "raw_delta": -1.347,
-          "shrunk_delta": -0.0732
+          "raw_delta": -1.408,
+          "shrunk_delta": -0.0754
         },
         "DA_Sentinel18": {
-          "raw_delta": -0.867,
+          "raw_delta": -0.866,
           "shrunk_delta": -0.0401
         }
       },
@@ -12929,7 +12929,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426041__c0f6bf66",
       "core_signature_hash": "a810252fd0dfa1f2",
-      "count": 37147,
+      "count": 37088,
       "early_item_holder": "DA_KogMaw18_AD",
       "early_units": [
         {
@@ -12963,24 +12963,24 @@
       "min_gold_floor": 30,
       "name_vi": "Sivir Thợ Săn · Nidalee",
       "place_probs_posterior": [
-        0.098202,
-        0.131961,
-        0.140669,
-        0.142049,
-        0.137148,
-        0.126941,
-        0.120672,
-        0.102358
+        0.098305,
+        0.131875,
+        0.140543,
+        0.142381,
+        0.136989,
+        0.126739,
+        0.120917,
+        0.102251
       ],
       "places_raw": [
-        3646,
-        4904,
-        5228,
-        5279,
-        5096,
-        4715,
-        4481,
-        3798
+        3644,
+        4893,
+        5215,
+        5283,
+        5082,
+        4700,
+        4483,
+        3788
       ],
       "preferred_augments": [
         "DA_18_FaeTraitAugment",
@@ -12998,7 +12998,7 @@
       "stock_catalog_jaccard": 1.0,
       "stock_catalog_target_id": "META_Sivir_Ve_Quan",
       "tier": "B",
-      "top4_rate_posterior": 0.5129,
+      "top4_rate_posterior": 0.5131,
       "units": [
         {
           "bis_items": [
@@ -13096,28 +13096,28 @@
         }
       ],
       "variant_id": "metatft-426041__c0f6bf66",
-      "win_rate_posterior": 0.0982
+      "win_rate_posterior": 0.0983
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.479,
-      "avg_place_raw": 4.4788,
+      "avg_place_posterior": 4.4795,
+      "avg_place_raw": 4.4792,
       "build_deltas_shrunk": {
         "DA_18_Lillia": {
-          "raw_delta": -1.329,
-          "shrunk_delta": -0.0615
+          "raw_delta": -1.309,
+          "shrunk_delta": -0.0595
         },
         "DA_18_Sivir": {
-          "raw_delta": -0.599,
-          "shrunk_delta": -0.1907
+          "raw_delta": -0.593,
+          "shrunk_delta": -0.1886
         },
         "DA_Amumu18": {
-          "raw_delta": -0.736,
-          "shrunk_delta": -0.2213
+          "raw_delta": -0.725,
+          "shrunk_delta": -0.217
         },
         "DA_Nidalee18_AP": {
-          "raw_delta": -0.69,
-          "shrunk_delta": -0.1963
+          "raw_delta": -0.714,
+          "shrunk_delta": -0.2025
         }
       },
       "carousel_priority": [
@@ -13129,7 +13129,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_primal_hunters__321edff4",
       "core_signature_hash": "a810252fd0dfa1f2",
-      "count": 78760,
+      "count": 78661,
       "early_item_holder": "DA_Cinderling18",
       "early_units": [
         {
@@ -13163,24 +13163,24 @@
       "min_gold_floor": 30,
       "name_vi": "Sivir Nguyên Sinh · Thợ Săn",
       "place_probs_posterior": [
-        0.097589,
-        0.124354,
-        0.141978,
-        0.145013,
-        0.139288,
-        0.131852,
-        0.120209,
-        0.099717
+        0.097749,
+        0.124168,
+        0.142017,
+        0.144878,
+        0.139234,
+        0.13184,
+        0.120297,
+        0.099817
       ],
       "places_raw": [
-        7684,
-        9795,
-        11185,
-        11424,
-        10972,
-        10385,
-        9466,
-        7849
+        7687,
+        9768,
+        11174,
+        11399,
+        10954,
+        10371,
+        9461,
+        7847
       ],
       "preferred_augments": [
         "DA_18_PrimalAugment_Sivir",
@@ -13198,7 +13198,7 @@
       "stock_catalog_jaccard": 1.0,
       "stock_catalog_target_id": "META_Sivir_Ve_Quan",
       "tier": "B",
-      "top4_rate_posterior": 0.5089,
+      "top4_rate_posterior": 0.5088,
       "units": [
         {
           "bis_items": [
@@ -13297,35 +13297,35 @@
         }
       ],
       "variant_id": "set-18-primal-hunters__321edff4",
-      "win_rate_posterior": 0.0976
+      "win_rate_posterior": 0.0977
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.4911,
-      "avg_place_raw": 4.4909,
+      "avg_place_posterior": 4.4909,
+      "avg_place_raw": 4.4907,
       "build_deltas_shrunk": {
         "DA_18_Alune": {
-          "raw_delta": -2.043,
-          "shrunk_delta": -0.0542
+          "raw_delta": -2.04,
+          "shrunk_delta": -0.0541
         },
         "DA_18_Aphelios": {
-          "raw_delta": -0.523,
-          "shrunk_delta": -0.1328
+          "raw_delta": -0.543,
+          "shrunk_delta": -0.1382
         },
         "DA_Sentinel18": {
-          "raw_delta": -0.587,
-          "shrunk_delta": -0.0537
+          "raw_delta": -0.595,
+          "shrunk_delta": -0.0548
         },
         "DA_Taric18": {
-          "raw_delta": -1.948,
-          "shrunk_delta": -0.0788
+          "raw_delta": -1.986,
+          "shrunk_delta": -0.082
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426053__44882228",
       "core_signature_hash": "ac3890221e0df66b",
-      "count": 90710,
+      "count": 90676,
       "early_item_holder": "DA_18_Kayle",
       "early_units": [
         {
@@ -13359,24 +13359,24 @@
       "min_gold_floor": 40,
       "name_vi": "Alune Mặt Trăng · Aphelios",
       "place_probs_posterior": [
-        0.125714,
-        0.125697,
-        0.124738,
-        0.122839,
-        0.125812,
-        0.126717,
-        0.128777,
-        0.119706
+        0.125597,
+        0.125722,
+        0.124828,
+        0.122973,
+        0.125738,
+        0.126764,
+        0.128825,
+        0.119553
       ],
       "places_raw": [
-        11406,
-        11403,
-        11315,
-        11142,
-        11412,
+        11391,
+        11401,
+        11319,
+        11150,
+        11401,
         11494,
         11681,
-        10857
+        10839
       ],
       "preferred_augments": [
         "DA_18_LunarTraitAugment",
@@ -13394,7 +13394,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.499,
+      "top4_rate_posterior": 0.4991,
       "units": [
         {
           "bis_items": [
@@ -13500,35 +13500,35 @@
         }
       ],
       "variant_id": "metatft-426053__44882228",
-      "win_rate_posterior": 0.1257
+      "win_rate_posterior": 0.1256
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.4919,
-      "avg_place_raw": 4.4916,
+      "avg_place_posterior": 4.494,
+      "avg_place_raw": 4.4937,
       "build_deltas_shrunk": {
         "DA_18_Alune": {
-          "raw_delta": -1.409,
-          "shrunk_delta": -0.0411
+          "raw_delta": -1.327,
+          "shrunk_delta": -0.0376
         },
         "DA_18_Aphelios": {
-          "raw_delta": -0.51,
-          "shrunk_delta": -0.1601
+          "raw_delta": -0.515,
+          "shrunk_delta": -0.162
         },
         "DA_18_Lillia": {
-          "raw_delta": -1.014,
-          "shrunk_delta": -0.0427
+          "raw_delta": -1.046,
+          "shrunk_delta": -0.0449
         },
         "DA_Lux18_Base": {
-          "raw_delta": -1.44,
-          "shrunk_delta": -0.033
+          "raw_delta": -1.436,
+          "shrunk_delta": -0.0329
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426026__a3a111e0",
       "core_signature_hash": "408227ccf881f970",
-      "count": 58058,
+      "count": 58020,
       "early_item_holder": "DA_18_LeBlanc",
       "early_units": [
         {
@@ -13562,24 +13562,24 @@
       "min_gold_floor": 40,
       "name_vi": "Alune Mặt Trăng · Thuật Sư",
       "place_probs_posterior": [
-        0.12451,
-        0.124395,
-        0.127365,
-        0.126291,
-        0.125452,
-        0.123841,
-        0.124118,
-        0.124028
+        0.124435,
+        0.124408,
+        0.127242,
+        0.125961,
+        0.125414,
+        0.123939,
+        0.124371,
+        0.12423
       ],
       "places_raw": [
-        7231,
-        7223,
-        7395,
-        7332,
-        7283,
-        7189,
-        7205,
-        7200
+        7222,
+        7219,
+        7383,
+        7308,
+        7276,
+        7190,
+        7215,
+        7207
       ],
       "preferred_augments": [
         "DA_18_ElderwoodTraitAugment",
@@ -13597,7 +13597,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.5026,
+      "top4_rate_posterior": 0.502,
       "units": [
         {
           "bis_items": [
@@ -13703,28 +13703,28 @@
         }
       ],
       "variant_id": "metatft-426026__a3a111e0",
-      "win_rate_posterior": 0.1245
+      "win_rate_posterior": 0.1244
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.5037,
-      "avg_place_raw": 4.5035,
+      "avg_place_posterior": 4.5031,
+      "avg_place_raw": 4.5029,
       "build_deltas_shrunk": {
         "DA_18_Malphite": {
-          "raw_delta": -0.607,
-          "shrunk_delta": -0.1956
+          "raw_delta": -0.623,
+          "shrunk_delta": -0.2012
         },
         "DA_18_Warwick": {
           "raw_delta": -0.233,
           "shrunk_delta": -0.1046
         },
         "DA_Brambleback18": {
-          "raw_delta": -0.603,
-          "shrunk_delta": -0.1791
+          "raw_delta": -0.609,
+          "shrunk_delta": -0.1809
         },
         "DA_Murkwolf18": {
-          "raw_delta": -0.422,
-          "shrunk_delta": -0.0974
+          "raw_delta": -0.41,
+          "shrunk_delta": -0.0948
         }
       },
       "carousel_priority": [
@@ -13736,7 +13736,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_warwick_rr__3d74ae84",
       "core_signature_hash": "d4204bde1bdf51dc",
-      "count": 94558,
+      "count": 94470,
       "early_item_holder": "DA_18_Warwick",
       "early_units": [
         {
@@ -13770,24 +13770,24 @@
       "min_gold_floor": 30,
       "name_vi": "Warwick Gai Đen · Sói Hắc Ám",
       "place_probs_posterior": [
-        0.070912,
-        0.140407,
-        0.153181,
-        0.147009,
-        0.140465,
-        0.131894,
-        0.118382,
-        0.09775
+        0.070872,
+        0.140506,
+        0.15309,
+        0.147061,
+        0.140575,
+        0.132028,
+        0.118313,
+        0.097555
       ],
       "places_raw": [
-        6699,
-        13280,
-        14489,
-        13904,
-        13284,
-        12472,
-        11192,
-        9238
+        6689,
+        13277,
+        14467,
+        13896,
+        13282,
+        12473,
+        11175,
+        9211
       ],
       "preferred_augments": [
         "DA_WorththeWaitII",
@@ -13907,31 +13907,31 @@
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFloraFatalisAugment",
-      "avg_place_posterior": 4.5247,
-      "avg_place_raw": 4.5247,
+      "avg_place_posterior": 4.5251,
+      "avg_place_raw": 4.525,
       "build_deltas_shrunk": {
         "DA_18_Alistar": {
-          "raw_delta": -0.947,
-          "shrunk_delta": -0.3234
+          "raw_delta": -0.955,
+          "shrunk_delta": -0.3262
         },
         "DA_18_LeBlanc": {
-          "raw_delta": -0.818,
-          "shrunk_delta": -0.2139
+          "raw_delta": -0.819,
+          "shrunk_delta": -0.2132
         },
         "DA_18_Ornn": {
-          "raw_delta": -0.441,
-          "shrunk_delta": -0.1299
+          "raw_delta": -0.449,
+          "shrunk_delta": -0.1322
         },
         "DA_18_Veigar": {
-          "raw_delta": 0.119,
-          "shrunk_delta": 0.0446
+          "raw_delta": 0.131,
+          "shrunk_delta": 0.049
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426014__19bc4664",
       "core_signature_hash": "cd09d8ba1aad4825",
-      "count": 216548,
+      "count": 216259,
       "early_item_holder": "DA_18_Veigar",
       "early_units": [
         {
@@ -13965,24 +13965,24 @@
       "min_gold_floor": 30,
       "name_vi": "LeBlanc Thực Vật",
       "place_probs_posterior": [
-        0.112874,
-        0.129409,
-        0.127512,
-        0.127731,
-        0.128738,
-        0.125569,
-        0.122852,
-        0.125315
+        0.112868,
+        0.129388,
+        0.127585,
+        0.12768,
+        0.128665,
+        0.125533,
+        0.122822,
+        0.125459
       ],
       "places_raw": [
-        24443,
-        28025,
-        27613,
-        27660,
-        27878,
-        27191,
-        26602,
-        27136
+        24409,
+        27983,
+        27592,
+        27612,
+        27825,
+        27147,
+        26560,
+        27131
       ],
       "preferred_augments": [
         "DA_18_ElderwoodTraitAugment",
@@ -14094,31 +14094,31 @@
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemElderwood",
-      "avg_place_posterior": 4.5286,
-      "avg_place_raw": 4.5286,
+      "avg_place_posterior": 4.5283,
+      "avg_place_raw": 4.5283,
       "build_deltas_shrunk": {
         "DA_18_Ezreal": {
-          "raw_delta": -0.693,
-          "shrunk_delta": -0.2102
+          "raw_delta": -0.701,
+          "shrunk_delta": -0.2119
         },
         "DA_18_Hecarim": {
-          "raw_delta": -0.884,
-          "shrunk_delta": -0.0912
+          "raw_delta": -0.867,
+          "shrunk_delta": -0.09
         },
         "DA_18_Ornn": {
-          "raw_delta": -0.442,
-          "shrunk_delta": -0.0788
+          "raw_delta": -0.427,
+          "shrunk_delta": -0.0754
         },
         "DA_18_Soraka": {
-          "raw_delta": -0.335,
-          "shrunk_delta": -0.1133
+          "raw_delta": -0.321,
+          "shrunk_delta": -0.1082
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426036__a1913cfe",
       "core_signature_hash": "479d9ba44b8787dd",
-      "count": 628939,
+      "count": 628761,
       "early_item_holder": "DA_18_Xayah",
       "early_units": [
         {
@@ -14152,24 +14152,24 @@
       "min_gold_floor": 30,
       "name_vi": "Ezreal Thần Rừng · Soraka",
       "place_probs_posterior": [
-        0.143005,
-        0.106738,
-        0.111261,
-        0.12032,
-        0.128823,
-        0.135598,
-        0.1347,
-        0.119555
+        0.143072,
+        0.106697,
+        0.111263,
+        0.120348,
+        0.128836,
+        0.135541,
+        0.134685,
+        0.119558
       ],
       "places_raw": [
-        89946,
-        67130,
-        69974,
-        75673,
-        81022,
-        85284,
-        84719,
-        75191
+        89963,
+        67085,
+        69956,
+        75669,
+        81007,
+        85224,
+        84685,
+        75172
       ],
       "preferred_augments": [
         "DA_18_SprykinAugment",
@@ -14187,7 +14187,7 @@
       "stock_catalog_jaccard": 0.7692,
       "stock_catalog_target_id": "META_Ezreal_Than_Rung",
       "tier": "B",
-      "top4_rate_posterior": 0.4813,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -14297,27 +14297,27 @@
         }
       ],
       "variant_id": "metatft-426036__a1913cfe",
-      "win_rate_posterior": 0.143
+      "win_rate_posterior": 0.1431
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.5292,
-      "avg_place_raw": 4.529,
+      "avg_place_posterior": 4.5307,
+      "avg_place_raw": 4.5305,
       "build_deltas_shrunk": {
         "DA_18_Diana": {
-          "raw_delta": -1.125,
-          "shrunk_delta": -0.0174
+          "raw_delta": -1.13,
+          "shrunk_delta": -0.0175
         },
         "DA_18_Warwick": {
-          "raw_delta": -1.375,
-          "shrunk_delta": -0.0213
+          "raw_delta": -1.363,
+          "shrunk_delta": -0.0198
         },
         "DA_Brambleback18": {
-          "raw_delta": -1.548,
-          "shrunk_delta": -0.0196
+          "raw_delta": -1.553,
+          "shrunk_delta": -0.0197
         },
         "DA_Sentinel18": {
-          "raw_delta": -1.925,
+          "raw_delta": -1.929,
           "shrunk_delta": -0.0189
         }
       },
@@ -14325,7 +14325,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426037__992cdfe4",
       "core_signature_hash": "63665f065b8a8e82",
-      "count": 50012,
+      "count": 49995,
       "early_item_holder": "DA_18_Akali_AD",
       "early_units": [
         {
@@ -14359,24 +14359,24 @@
       "min_gold_floor": 30,
       "name_vi": "Warwick Tàn Phá",
       "place_probs_posterior": [
-        0.055401,
-        0.130612,
-        0.159949,
-        0.161374,
-        0.156892,
-        0.134573,
-        0.114245,
-        0.086954
+        0.055241,
+        0.130477,
+        0.160222,
+        0.161129,
+        0.156806,
+        0.134638,
+        0.114404,
+        0.087083
       ],
       "places_raw": [
-        2762,
-        6534,
-        8005,
-        8076,
-        7851,
-        6731,
-        5711,
-        4342
+        2753,
+        6525,
+        8016,
+        8061,
+        7844,
+        6732,
+        5717,
+        4347
       ],
       "preferred_augments": [
         "DA_Kingslayer",
@@ -14394,7 +14394,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.5073,
+      "top4_rate_posterior": 0.5071,
       "units": [
         {
           "bis_items": [
@@ -14494,35 +14494,35 @@
         }
       ],
       "variant_id": "metatft-426037__992cdfe4",
-      "win_rate_posterior": 0.0554
+      "win_rate_posterior": 0.0552
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.5314,
-      "avg_place_raw": 4.5312,
+      "avg_place_posterior": 4.5325,
+      "avg_place_raw": 4.5324,
       "build_deltas_shrunk": {
         "DA_18_Maokai": {
-          "raw_delta": -1.201,
-          "shrunk_delta": -0.3215
+          "raw_delta": -1.205,
+          "shrunk_delta": -0.3212
         },
         "DA_18_Sivir": {
-          "raw_delta": -0.984,
-          "shrunk_delta": -0.1176
+          "raw_delta": -0.97,
+          "shrunk_delta": -0.1113
         },
         "DA_18_Zyra": {
-          "raw_delta": -0.643,
-          "shrunk_delta": -0.2642
+          "raw_delta": -0.636,
+          "shrunk_delta": -0.2614
         },
         "DA_Amumu18": {
-          "raw_delta": -0.3,
-          "shrunk_delta": -0.1033
+          "raw_delta": -0.291,
+          "shrunk_delta": -0.1001
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426032__2feef8cf",
       "core_signature_hash": "299d4ba4db70c397",
-      "count": 89305,
+      "count": 89251,
       "early_item_holder": "DA_Cinderling18",
       "early_units": [
         {
@@ -14556,24 +14556,24 @@
       "min_gold_floor": 30,
       "name_vi": "Sivir Nguyên Sinh · Zyra",
       "place_probs_posterior": [
-        0.116121,
-        0.117678,
-        0.128038,
-        0.130044,
-        0.132304,
-        0.131311,
-        0.129826,
-        0.114678
+        0.116089,
+        0.117727,
+        0.127791,
+        0.130056,
+        0.132171,
+        0.131424,
+        0.129972,
+        0.11477
       ],
       "places_raw": [
-        10371,
-        10509,
-        11435,
-        11614,
-        11816,
-        11727,
-        11594,
-        10239
+        10362,
+        10507,
+        11406,
+        11608,
+        11797,
+        11730,
+        11600,
+        10241
       ],
       "preferred_augments": [
         "DA_18_BlossomTraitAugment",
@@ -14591,7 +14591,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.4919,
+      "top4_rate_posterior": 0.4917,
       "units": [
         {
           "bis_items": [
@@ -14709,20 +14709,20 @@
       "avg_place_raw": 4.5874,
       "build_deltas_shrunk": {
         "DA_18_Sejuani": {
-          "raw_delta": -0.78,
-          "shrunk_delta": -0.3374
+          "raw_delta": -0.774,
+          "shrunk_delta": -0.3347
         },
         "DA_18_Yorick": {
-          "raw_delta": -0.243,
-          "shrunk_delta": -0.0362
+          "raw_delta": -0.218,
+          "shrunk_delta": -0.0322
         },
         "DA_18_Yunara": {
-          "raw_delta": -0.455,
-          "shrunk_delta": -0.2165
+          "raw_delta": -0.454,
+          "shrunk_delta": -0.216
         },
         "DA_Karma18": {
-          "raw_delta": -0.445,
-          "shrunk_delta": -0.2136
+          "raw_delta": -0.446,
+          "shrunk_delta": -0.2141
         }
       },
       "carousel_priority": [
@@ -14734,7 +14734,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_solara_yunara__8eec4c4e",
       "core_signature_hash": "3b429cdeff90b4b7",
-      "count": 327585,
+      "count": 327013,
       "early_item_holder": "DA_Karma18",
       "early_units": [
         {
@@ -14768,24 +14768,24 @@
       "min_gold_floor": 30,
       "name_vi": "Yunara Hoa Linh",
       "place_probs_posterior": [
-        0.122347,
-        0.134355,
-        0.120542,
-        0.112863,
-        0.111732,
-        0.115403,
-        0.129863,
-        0.152895
+        0.122289,
+        0.134391,
+        0.120508,
+        0.112932,
+        0.111811,
+        0.115339,
+        0.12987,
+        0.15286
       ],
       "places_raw": [
-        40081,
-        44015,
-        39487,
-        36970,
-        36599,
-        37802,
-        42541,
-        50090
+        39992,
+        43950,
+        39407,
+        36928,
+        36561,
+        37715,
+        42469,
+        49991
       ],
       "preferred_augments": [
         "DA_SwordOverflow",
@@ -14906,24 +14906,24 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.5907,
-      "avg_place_raw": 4.5907,
+      "avg_place_posterior": 4.5903,
+      "avg_place_raw": 4.5902,
       "build_deltas_shrunk": {
         "DA_18_Caitlyn": {
-          "raw_delta": -0.508,
-          "shrunk_delta": -0.2056
+          "raw_delta": -0.515,
+          "shrunk_delta": -0.2085
         },
         "DA_18_Sivir": {
-          "raw_delta": -1.229,
-          "shrunk_delta": -0.3362
+          "raw_delta": -1.232,
+          "shrunk_delta": -0.3378
         },
         "DA_Scuttlecrab18": {
-          "raw_delta": -0.51,
-          "shrunk_delta": -0.1758
+          "raw_delta": -0.523,
+          "shrunk_delta": -0.1804
         },
         "DA_Vi18": {
-          "raw_delta": -0.549,
-          "shrunk_delta": -0.0438
+          "raw_delta": -0.545,
+          "shrunk_delta": -0.0443
         }
       },
       "carousel_priority": [
@@ -14935,7 +14935,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_caitlyn_hunters__84610a97",
       "core_signature_hash": "ef6117bf78d622a4",
-      "count": 75664,
+      "count": 75598,
       "early_item_holder": "DA_18_Caitlyn",
       "early_units": [
         {
@@ -14969,24 +14969,24 @@
       "min_gold_floor": 30,
       "name_vi": "Caitlyn Thợ Săn",
       "place_probs_posterior": [
-        0.083967,
-        0.128245,
-        0.140403,
-        0.140449,
-        0.134358,
-        0.129969,
-        0.125263,
-        0.117346
+        0.084,
+        0.128185,
+        0.140394,
+        0.140571,
+        0.134383,
+        0.130043,
+        0.125134,
+        0.11729
       ],
       "places_raw": [
-        6349,
-        9705,
-        10626,
+        6346,
+        9692,
+        10616,
         10629,
-        10167,
-        9834,
-        9477,
-        8877
+        10160,
+        9831,
+        9459,
+        8865
       ],
       "preferred_augments": [
         "DA_BackupBows",
@@ -15094,24 +15094,24 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6095,
-      "avg_place_raw": 4.6095,
+      "avg_place_posterior": 4.6096,
+      "avg_place_raw": 4.6096,
       "build_deltas_shrunk": {
         "DA_18_Cassiopeia": {
-          "raw_delta": -0.546,
-          "shrunk_delta": -0.1902
+          "raw_delta": -0.536,
+          "shrunk_delta": -0.1868
         },
         "DA_18_Lillia": {
-          "raw_delta": -1.003,
-          "shrunk_delta": -0.0293
+          "raw_delta": -1.002,
+          "shrunk_delta": -0.0292
         },
         "DA_18_Rammus": {
-          "raw_delta": -0.55,
-          "shrunk_delta": -0.1602
+          "raw_delta": -0.558,
+          "shrunk_delta": -0.1629
         },
         "DA_Fiddlesticks18": {
-          "raw_delta": -0.952,
-          "shrunk_delta": -0.2463
+          "raw_delta": -0.959,
+          "shrunk_delta": -0.2474
         }
       },
       "carousel_priority": [
@@ -15123,7 +15123,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_defender_cassio__8bc86b81",
       "core_signature_hash": "44ca4c8acf903d0b",
-      "count": 152560,
+      "count": 152486,
       "early_item_holder": "DA_18_Veigar",
       "early_units": [
         {
@@ -15157,24 +15157,24 @@
       "min_gold_floor": 30,
       "name_vi": "Cassiopeia Thuật Sư",
       "place_probs_posterior": [
-        0.076687,
-        0.124758,
-        0.137696,
-        0.144987,
-        0.143855,
-        0.139542,
-        0.126106,
-        0.106369
+        0.076711,
+        0.124792,
+        0.137638,
+        0.144946,
+        0.143827,
+        0.139544,
+        0.126089,
+        0.106453
       ],
       "places_raw": [
-        11694,
-        19034,
-        21009,
-        22122,
-        21949,
-        21290,
-        19238,
-        16224
+        11692,
+        19030,
+        20990,
+        22105,
+        21934,
+        21280,
+        19226,
+        16229
       ],
       "preferred_augments": [
         "DA_Ascension",
@@ -15284,31 +15284,31 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.637,
-      "avg_place_raw": 4.6371,
+      "avg_place_posterior": 4.6358,
+      "avg_place_raw": 4.636,
       "build_deltas_shrunk": {
         "DA_18_Ashe": {
-          "raw_delta": -1.027,
-          "shrunk_delta": -0.1788
+          "raw_delta": -1.024,
+          "shrunk_delta": -0.1765
         },
         "DA_18_Sett": {
-          "raw_delta": -1.603,
-          "shrunk_delta": -0.0218
+          "raw_delta": -1.182,
+          "shrunk_delta": -0.0183
         },
         "DA_18_Sivir": {
-          "raw_delta": -1.856,
-          "shrunk_delta": -0.0391
+          "raw_delta": -1.863,
+          "shrunk_delta": -0.0393
         },
         "DA_Lux18_Base": {
-          "raw_delta": -1.575,
-          "shrunk_delta": -0.0303
+          "raw_delta": -1.582,
+          "shrunk_delta": -0.0304
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426046__2321808c",
       "core_signature_hash": "0da0438cfea926c1",
-      "count": 32757,
+      "count": 32760,
       "early_item_holder": "DA_Cinderling18",
       "early_units": [
         {
@@ -15342,24 +15342,24 @@
       "min_gold_floor": 40,
       "name_vi": "Ashe Hoa Linh · Sivir",
       "place_probs_posterior": [
-        0.103946,
-        0.124892,
-        0.121546,
-        0.124507,
-        0.127338,
-        0.131901,
-        0.134488,
-        0.131382
+        0.103908,
+        0.125457,
+        0.121474,
+        0.124404,
+        0.127022,
+        0.131737,
+        0.134567,
+        0.131431
       ],
       "places_raw": [
-        3404,
-        4092,
-        3981,
-        4078,
-        4171,
-        4321,
-        4406,
-        4304
+        3403,
+        4111,
+        3979,
+        4075,
+        4161,
+        4316,
+        4409,
+        4306
       ],
       "preferred_augments": [
         "DA_18_BlossomTraitAugment",
@@ -15377,7 +15377,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.4749,
+      "top4_rate_posterior": 0.4752,
       "units": [
         {
           "bis_items": [
@@ -15477,24 +15477,24 @@
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFae",
-      "avg_place_posterior": 4.6826,
-      "avg_place_raw": 4.6827,
+      "avg_place_posterior": 4.6824,
+      "avg_place_raw": 4.6824,
       "build_deltas_shrunk": {
         "DA_18_Kayle": {
-          "raw_delta": -1.135,
-          "shrunk_delta": -0.1814
+          "raw_delta": -1.103,
+          "shrunk_delta": -0.1743
         },
         "DA_18_Ornn": {
-          "raw_delta": -0.45,
-          "shrunk_delta": -0.0498
+          "raw_delta": -0.462,
+          "shrunk_delta": -0.0508
         },
         "DA_18_Sejuani": {
-          "raw_delta": -0.967,
-          "shrunk_delta": -0.1167
+          "raw_delta": -0.943,
+          "shrunk_delta": -0.1154
         },
         "DA_18_Xayah": {
           "raw_delta": -0.822,
-          "shrunk_delta": -0.1268
+          "shrunk_delta": -0.1264
         }
       },
       "carousel_priority": [
@@ -15506,7 +15506,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_solar_kayle__c1adb326",
       "core_signature_hash": "bdd7eda74bbec006",
-      "count": 232317,
+      "count": 232122,
       "early_item_holder": "DA_18_Ornn",
       "early_units": [
         {
@@ -15540,24 +15540,24 @@
       "min_gold_floor": 30,
       "name_vi": "Kayle Tiên Linh",
       "place_probs_posterior": [
-        0.124266,
-        0.112136,
-        0.112591,
-        0.115428,
-        0.119717,
-        0.126867,
-        0.137153,
-        0.151842
+        0.124295,
+        0.112157,
+        0.112656,
+        0.115336,
+        0.119753,
+        0.126819,
+        0.137118,
+        0.151866
       ],
       "places_raw": [
-        28871,
-        26050,
-        26155,
-        26814,
-        27811,
-        29473,
-        31864,
-        35279
+        28854,
+        26033,
+        26148,
+        26770,
+        27796,
+        29437,
+        31829,
+        35255
       ],
       "preferred_augments": [
         "DA_18_SolarTraitAugment",
@@ -15665,31 +15665,31 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.7092,
-      "avg_place_raw": 4.7093,
+      "avg_place_posterior": 4.7091,
+      "avg_place_raw": 4.7092,
       "build_deltas_shrunk": {
         "DA_18_Kennen": {
-          "raw_delta": -1.134,
-          "shrunk_delta": -0.0111
+          "raw_delta": -1.087,
+          "shrunk_delta": -0.0199
         },
         "DA_18_Rammus": {
-          "raw_delta": -0.69,
-          "shrunk_delta": -0.0898
+          "raw_delta": -0.678,
+          "shrunk_delta": -0.0879
         },
         "DA_18_Teemo": {
-          "raw_delta": -1.684,
-          "shrunk_delta": -0.0197
+          "raw_delta": -1.657,
+          "shrunk_delta": -0.0178
         },
         "DA_18_Tristana": {
-          "raw_delta": -0.705,
-          "shrunk_delta": -0.0383
+          "raw_delta": -0.7,
+          "shrunk_delta": -0.0381
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426047__7058e103",
       "core_signature_hash": "c7361fc939acdc59",
-      "count": 154457,
+      "count": 154376,
       "early_item_holder": "DA_18_Xayah",
       "early_units": [
         {
@@ -15723,24 +15723,24 @@
       "min_gold_floor": 30,
       "name_vi": "Tristana Tinh Nghịch",
       "place_probs_posterior": [
-        0.050399,
-        0.113313,
-        0.145799,
-        0.157236,
-        0.158887,
-        0.147311,
-        0.128918,
+        0.050421,
+        0.11332,
+        0.145823,
+        0.157189,
+        0.158905,
+        0.147239,
+        0.128966,
         0.098137
       ],
       "places_raw": [
-        7775,
-        17501,
-        22523,
-        24291,
-        24546,
-        22756,
-        19912,
-        15153
+        7774,
+        17493,
+        22515,
+        24271,
+        24536,
+        22733,
+        19909,
+        15145
       ],
       "preferred_augments": [
         "DA_18_SprykinAugment",
@@ -15758,7 +15758,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4667,
+      "top4_rate_posterior": 0.4668,
       "units": [
         {
           "bis_items": [
@@ -15858,24 +15858,24 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.7136,
-      "avg_place_raw": 4.7136,
+      "avg_place_posterior": 4.7135,
+      "avg_place_raw": 4.7135,
       "build_deltas_shrunk": {
         "DA_18_ElderDragon": {
-          "raw_delta": -1.03,
-          "shrunk_delta": -0.4746
+          "raw_delta": -1.035,
+          "shrunk_delta": -0.4766
         },
         "DA_18_Kennen": {
-          "raw_delta": -1.053,
-          "shrunk_delta": -0.2327
+          "raw_delta": -1.026,
+          "shrunk_delta": -0.2261
         },
         "DA_18_Maokai": {
-          "raw_delta": -1.051,
-          "shrunk_delta": -0.501
+          "raw_delta": -1.05,
+          "shrunk_delta": -0.5006
         },
         "DA_Draven18": {
-          "raw_delta": -0.788,
-          "shrunk_delta": -0.3775
+          "raw_delta": -0.785,
+          "shrunk_delta": -0.3761
         }
       },
       "carousel_priority": [
@@ -15887,7 +15887,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_dragon_princess__7274f765",
       "core_signature_hash": "52a03727b1b10213",
-      "count": 823650,
+      "count": 822997,
       "early_item_holder": "DA_Cinderling18",
       "early_units": [
         {
@@ -15922,23 +15922,23 @@
       "name_vi": "Rồng Ngàn Tuổi Quái Rừng · Ivern",
       "place_probs_posterior": [
         0.170426,
-        0.113114,
-        0.088588,
-        0.087036,
-        0.094621,
-        0.107421,
-        0.124926,
-        0.213868
+        0.113133,
+        0.088587,
+        0.087046,
+        0.094601,
+        0.107475,
+        0.124846,
+        0.213886
       ],
       "places_raw": [
-        140381,
-        93165,
-        72960,
-        71681,
-        77929,
-        88474,
-        102894,
-        176166
+        140270,
+        93107,
+        72901,
+        71632,
+        77851,
+        88448,
+        102747,
+        176041
       ],
       "preferred_augments": [
         "DA_BirthdayReunion",
@@ -16064,24 +16064,24 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.8039,
-      "avg_place_raw": 4.8045,
+      "avg_place_posterior": 4.8051,
+      "avg_place_raw": 4.8057,
       "build_deltas_shrunk": {
         "DA_18_Diana": {
-          "raw_delta": -1.599,
+          "raw_delta": -1.602,
           "shrunk_delta": -0.0263
         },
         "DA_18_Ezreal": {
-          "raw_delta": -1.006,
-          "shrunk_delta": -0.1271
+          "raw_delta": -1.013,
+          "shrunk_delta": -0.1291
         },
         "DA_18_Hecarim": {
-          "raw_delta": -0.451,
-          "shrunk_delta": -0.1069
+          "raw_delta": -0.431,
+          "shrunk_delta": -0.1024
         },
         "DA_18_KhaZix": {
-          "raw_delta": -0.2,
-          "shrunk_delta": -0.0652
+          "raw_delta": -0.31,
+          "shrunk_delta": -0.0712
         }
       },
       "carousel_priority": [
@@ -16093,7 +16093,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_lunarwood_khazix__34e966bb",
       "core_signature_hash": "7f02ee47d052e4ea",
-      "count": 48193,
+      "count": 48130,
       "early_item_holder": "DA_18_KhaZix",
       "early_units": [
         {
@@ -16127,24 +16127,24 @@
       "min_gold_floor": 30,
       "name_vi": "Diana Mặt Trăng · Kha'Zix",
       "place_probs_posterior": [
-        0.078581,
-        0.111431,
-        0.126961,
-        0.129142,
-        0.133654,
-        0.140194,
-        0.144767,
-        0.13527
+        0.078456,
+        0.111225,
+        0.126981,
+        0.129165,
+        0.133704,
+        0.140501,
+        0.144708,
+        0.13526
       ],
       "places_raw": [
-        3782,
-        5369,
-        6119,
-        6224,
-        6442,
-        6758,
-        6979,
-        6520
+        3771,
+        5352,
+        6112,
+        6217,
+        6436,
+        6764,
+        6967,
+        6511
       ],
       "preferred_augments": [
         "DA_ChampDelivery",
@@ -16162,7 +16162,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4461,
+      "top4_rate_posterior": 0.4458,
       "units": [
         {
           "bis_items": [
@@ -16262,235 +16262,35 @@
         }
       ],
       "variant_id": "set-18-lunarwood-khazix__34e966bb",
-      "win_rate_posterior": 0.0786
+      "win_rate_posterior": 0.0785
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFae",
-      "avg_place_posterior": 4.8178,
-      "avg_place_raw": 4.8184,
-      "build_deltas_shrunk": {
-        "DA_18_Rammus": {
-          "raw_delta": -1.607,
-          "shrunk_delta": -0.0294
-        },
-        "DA_18_Rengar": {
-          "raw_delta": -1.212,
-          "shrunk_delta": -0.1504
-        },
-        "DA_18_Tristana": {
-          "raw_delta": -0.999,
-          "shrunk_delta": -0.1012
-        },
-        "DA_Vi18": {
-          "raw_delta": -2.045,
-          "shrunk_delta": -0.0431
-        }
-      },
-      "carousel_priority": [
-        "DA_GuinsoosRageblade",
-        "DA_EdgeOfNight",
-        "DA_Component_NegatronCloak",
-        "DA_Component_RecurveBow"
-      ],
-      "catalog_jaccard": 1.0,
-      "catalog_target_id": "META_V2_set_18_fae_tristana_copy__d671a7e0",
-      "core_signature_hash": "2a26dab6bf025a17",
-      "count": 54252,
-      "early_item_holder": "DA_18_Tristana",
-      "early_units": [
-        {
-          "id": "DA_18_Rakan",
-          "ue5_col": 3,
-          "ue5_row": 3,
-          "ue5_slot": 24
-        },
-        {
-          "id": "DA_18_Xayah",
-          "ue5_col": 0,
-          "ue5_row": 0,
-          "ue5_slot": 0
-        },
-        {
-          "id": "DA_18_Yorick",
-          "ue5_col": 2,
-          "ue5_row": 3,
-          "ue5_slot": 23
-        },
-        {
-          "id": "DA_18_Rengar",
-          "ue5_col": 4,
-          "ue5_row": 3,
-          "ue5_slot": 25
-        }
-      ],
-      "has_stats": true,
-      "levelling_style": "lv7_reroll",
-      "max_level_target": 9,
-      "min_gold_floor": 30,
-      "name_vi": "Rengar Tiên Linh",
-      "place_probs_posterior": [
-        0.141913,
-        0.101706,
-        0.092091,
-        0.095537,
-        0.108902,
-        0.12857,
-        0.152116,
-        0.179165
-      ],
-      "places_raw": [
-        7704,
-        5515,
-        4991,
-        5178,
-        5905,
-        6975,
-        8256,
-        9728
-      ],
-      "preferred_augments": [
-        "DA_SpreadingRoots",
-        "DA_SpreadingRootsPlus",
-        "DA_18_BranchingOut",
-        "DA_18_BranchingOutPlus",
-        "DA_TheTraitTree",
-        "DA_HeroicGrabBagPlusPlus"
-      ],
-      "primary_carry": "DA_18_Rengar",
-      "roll_level": 7,
-      "roll_timing_stage": "4-1",
-      "secondary_carry": "DA_18_Tristana",
-      "source_kind": "merged",
-      "stock_catalog_jaccard": 0.0,
-      "stock_catalog_target_id": null,
-      "tier": "C",
-      "top4_rate_posterior": 0.4312,
-      "units": [
-        {
-          "bis_items": [
-            "DA_EdgeOfNight",
-            "DA_18_EmblemFae",
-            "DA_Quicksilver"
-          ],
-          "id": "DA_18_Rengar",
-          "is_core": true,
-          "star_target": 3,
-          "ue5_col": 6,
-          "ue5_row": 1,
-          "ue5_slot": 13,
-          "weight": 6.0
-        },
-        {
-          "bis_items": [
-            "DA_GuinsoosRageblade",
-            "DA_Deathblade",
-            "DA_HextechGunblade"
-          ],
-          "id": "DA_18_Tristana",
-          "is_core": true,
-          "star_target": 3,
-          "ue5_col": 6,
-          "ue5_row": 0,
-          "ue5_slot": 6,
-          "weight": 3.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_18_Lillia",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 0,
-          "ue5_row": 3,
-          "ue5_slot": 21,
-          "weight": 4.0
-        },
-        {
-          "bis_items": [
-            "DA_LastWhisper"
-          ],
-          "id": "DA_18_Sivir",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 4,
-          "ue5_row": 0,
-          "ue5_slot": 4,
-          "weight": 4.0
-        },
-        {
-          "bis_items": [
-            "DA_Crownguard",
-            "DA_SunfireCape",
-            "DA_GargoyleStoneplate"
-          ],
-          "id": "DA_18_Rammus",
-          "is_core": true,
-          "star_target": 2,
-          "ue5_col": 4,
-          "ue5_row": 3,
-          "ue5_slot": 25,
-          "weight": 3.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_Vi18",
-          "is_core": false,
-          "star_target": 2,
-          "ue5_col": 3,
-          "ue5_row": 3,
-          "ue5_slot": 24,
-          "weight": 3.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_18_Kobuko",
-          "is_core": false,
-          "star_target": 2,
-          "ue5_col": 2,
-          "ue5_row": 3,
-          "ue5_slot": 23,
-          "weight": 1.0
-        },
-        {
-          "bis_items": [],
-          "id": "DA_18_Rakan",
-          "is_core": false,
-          "star_target": 2,
-          "ue5_col": 1,
-          "ue5_row": 3,
-          "ue5_slot": 22,
-          "weight": 1.0
-        }
-      ],
-      "variant_id": "set-18-fae-tristana-copy__d671a7e0",
-      "win_rate_posterior": 0.1419
-    },
-    {
-      "activation_emblem_or_augment": "DA_18_EmblemFae",
-      "avg_place_posterior": 4.8206,
-      "avg_place_raw": 4.8215,
+      "avg_place_posterior": 4.8185,
+      "avg_place_raw": 4.8194,
       "build_deltas_shrunk": {
         "DA_18_Ezreal": {
-          "raw_delta": -1.902,
+          "raw_delta": -1.906,
           "shrunk_delta": -0.0205
         },
         "DA_18_Kennen": {
-          "raw_delta": -2.583,
-          "shrunk_delta": -0.0253
+          "raw_delta": -2.588,
+          "shrunk_delta": -0.0254
         },
         "DA_18_Soraka": {
-          "raw_delta": -1.26,
-          "shrunk_delta": -0.0207
+          "raw_delta": -1.088,
+          "shrunk_delta": -0.0169
         },
         "DA_Amumu18": {
-          "raw_delta": -0.848,
-          "shrunk_delta": -0.0139
+          "raw_delta": -0.852,
+          "shrunk_delta": -0.014
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426050__4cceb1b6",
       "core_signature_hash": "19b7d830c94c1823",
-      "count": 38395,
+      "count": 38319,
       "early_item_holder": "DA_18_Diana",
       "early_units": [
         {
@@ -16524,24 +16324,24 @@
       "min_gold_floor": 40,
       "name_vi": "Kennen Tiên Linh",
       "place_probs_posterior": [
-        0.087606,
-        0.103982,
-        0.117596,
-        0.129462,
-        0.134602,
-        0.144204,
-        0.144182,
-        0.138366
+        0.087754,
+        0.104214,
+        0.117906,
+        0.129353,
+        0.134244,
+        0.144203,
+        0.143869,
+        0.138457
       ],
       "places_raw": [
-        3360,
-        3990,
-        4514,
-        4971,
-        5169,
-        5539,
-        5538,
-        5314
+        3359,
+        3991,
+        4517,
+        4957,
+        5145,
+        5528,
+        5515,
+        5307
       ],
       "preferred_augments": [
         "DA_18_InfernoTraitAugment",
@@ -16559,7 +16359,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4386,
+      "top4_rate_posterior": 0.4392,
       "units": [
         {
           "bis_items": [
@@ -16665,35 +16465,235 @@
         }
       ],
       "variant_id": "metatft-426050__4cceb1b6",
-      "win_rate_posterior": 0.0876
+      "win_rate_posterior": 0.0878
+    },
+    {
+      "activation_emblem_or_augment": "DA_18_EmblemFae",
+      "avg_place_posterior": 4.8186,
+      "avg_place_raw": 4.8193,
+      "build_deltas_shrunk": {
+        "DA_18_Rammus": {
+          "raw_delta": -1.42,
+          "shrunk_delta": -0.0273
+        },
+        "DA_18_Rengar": {
+          "raw_delta": -0.877,
+          "shrunk_delta": -0.1954
+        },
+        "DA_18_Tristana": {
+          "raw_delta": -1.0,
+          "shrunk_delta": -0.1019
+        },
+        "DA_Vi18": {
+          "raw_delta": -2.124,
+          "shrunk_delta": -0.0467
+        }
+      },
+      "carousel_priority": [
+        "DA_GuinsoosRageblade",
+        "DA_EdgeOfNight",
+        "DA_Component_NegatronCloak",
+        "DA_Component_RecurveBow"
+      ],
+      "catalog_jaccard": 1.0,
+      "catalog_target_id": "META_V2_set_18_fae_tristana_copy__d671a7e0",
+      "core_signature_hash": "2a26dab6bf025a17",
+      "count": 54149,
+      "early_item_holder": "DA_18_Tristana",
+      "early_units": [
+        {
+          "id": "DA_18_Rakan",
+          "ue5_col": 3,
+          "ue5_row": 3,
+          "ue5_slot": 24
+        },
+        {
+          "id": "DA_18_Xayah",
+          "ue5_col": 0,
+          "ue5_row": 0,
+          "ue5_slot": 0
+        },
+        {
+          "id": "DA_18_Yorick",
+          "ue5_col": 2,
+          "ue5_row": 3,
+          "ue5_slot": 23
+        },
+        {
+          "id": "DA_18_Rengar",
+          "ue5_col": 4,
+          "ue5_row": 3,
+          "ue5_slot": 25
+        }
+      ],
+      "has_stats": true,
+      "levelling_style": "lv7_reroll",
+      "max_level_target": 9,
+      "min_gold_floor": 30,
+      "name_vi": "Rengar Tiên Linh",
+      "place_probs_posterior": [
+        0.141684,
+        0.101825,
+        0.092008,
+        0.095571,
+        0.109053,
+        0.12852,
+        0.152092,
+        0.179247
+      ],
+      "places_raw": [
+        7677,
+        5511,
+        4977,
+        5170,
+        5902,
+        6959,
+        8239,
+        9714
+      ],
+      "preferred_augments": [
+        "DA_SpreadingRoots",
+        "DA_SpreadingRootsPlus",
+        "DA_18_BranchingOut",
+        "DA_18_BranchingOutPlus",
+        "DA_TheTraitTree",
+        "DA_HeroicGrabBagPlusPlus"
+      ],
+      "primary_carry": "DA_18_Rengar",
+      "roll_level": 7,
+      "roll_timing_stage": "4-1",
+      "secondary_carry": "DA_18_Tristana",
+      "source_kind": "merged",
+      "stock_catalog_jaccard": 0.0,
+      "stock_catalog_target_id": null,
+      "tier": "C",
+      "top4_rate_posterior": 0.4311,
+      "units": [
+        {
+          "bis_items": [
+            "DA_EdgeOfNight",
+            "DA_18_EmblemFae",
+            "DA_Quicksilver"
+          ],
+          "id": "DA_18_Rengar",
+          "is_core": true,
+          "star_target": 3,
+          "ue5_col": 6,
+          "ue5_row": 1,
+          "ue5_slot": 13,
+          "weight": 6.0
+        },
+        {
+          "bis_items": [
+            "DA_GuinsoosRageblade",
+            "DA_Deathblade",
+            "DA_HextechGunblade"
+          ],
+          "id": "DA_18_Tristana",
+          "is_core": true,
+          "star_target": 3,
+          "ue5_col": 6,
+          "ue5_row": 0,
+          "ue5_slot": 6,
+          "weight": 3.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_18_Lillia",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 0,
+          "ue5_row": 3,
+          "ue5_slot": 21,
+          "weight": 4.0
+        },
+        {
+          "bis_items": [
+            "DA_LastWhisper"
+          ],
+          "id": "DA_18_Sivir",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 4,
+          "ue5_row": 0,
+          "ue5_slot": 4,
+          "weight": 4.0
+        },
+        {
+          "bis_items": [
+            "DA_Crownguard",
+            "DA_SunfireCape",
+            "DA_GargoyleStoneplate"
+          ],
+          "id": "DA_18_Rammus",
+          "is_core": true,
+          "star_target": 2,
+          "ue5_col": 4,
+          "ue5_row": 3,
+          "ue5_slot": 25,
+          "weight": 3.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_Vi18",
+          "is_core": false,
+          "star_target": 2,
+          "ue5_col": 3,
+          "ue5_row": 3,
+          "ue5_slot": 24,
+          "weight": 3.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_18_Kobuko",
+          "is_core": false,
+          "star_target": 2,
+          "ue5_col": 2,
+          "ue5_row": 3,
+          "ue5_slot": 23,
+          "weight": 1.0
+        },
+        {
+          "bis_items": [],
+          "id": "DA_18_Rakan",
+          "is_core": false,
+          "star_target": 2,
+          "ue5_col": 1,
+          "ue5_row": 3,
+          "ue5_slot": 22,
+          "weight": 1.0
+        }
+      ],
+      "variant_id": "set-18-fae-tristana-copy__d671a7e0",
+      "win_rate_posterior": 0.1417
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.8251,
-      "avg_place_raw": 4.8257,
+      "avg_place_posterior": 4.8269,
+      "avg_place_raw": 4.8275,
       "build_deltas_shrunk": {
         "DA_18_Diana": {
-          "raw_delta": -0.16,
-          "shrunk_delta": -0.0037
+          "raw_delta": -0.265,
+          "shrunk_delta": -0.0056
         },
         "DA_18_Hecarim": {
-          "raw_delta": -1.65,
-          "shrunk_delta": -0.0597
+          "raw_delta": -1.653,
+          "shrunk_delta": -0.0598
         },
         "DA_18_KhaZix": {
-          "raw_delta": -1.329,
+          "raw_delta": -1.196,
           "shrunk_delta": -0.0219
         },
         "DA_18_Rengar": {
-          "raw_delta": -0.396,
-          "shrunk_delta": -0.1521
+          "raw_delta": -0.404,
+          "shrunk_delta": -0.155
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426024__0efdbcd2",
       "core_signature_hash": "cb3777372602b89c",
-      "count": 61905,
+      "count": 61833,
       "early_item_holder": "DA_18_LeBlanc",
       "early_units": [
         {
@@ -16727,24 +16727,24 @@
       "min_gold_floor": 30,
       "name_vi": "Diana Mặt Trăng · Tiên Phong",
       "place_probs_posterior": [
-        0.086855,
-        0.108725,
-        0.122113,
-        0.122749,
-        0.13092,
-        0.136176,
-        0.14786,
-        0.144602
+        0.086746,
+        0.10869,
+        0.12198,
+        0.122714,
+        0.130879,
+        0.136141,
+        0.148032,
+        0.144818
       ],
       "places_raw": [
-        5373,
-        6729,
-        7559,
-        7598,
-        8105,
-        8431,
+        5360,
+        6719,
+        7542,
+        7587,
+        8093,
+        8419,
         9156,
-        8954
+        8957
       ],
       "preferred_augments": [
         "DA_18_ElderwoodTraitAugment",
@@ -16762,7 +16762,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4404,
+      "top4_rate_posterior": 0.4401,
       "units": [
         {
           "bis_items": [
@@ -16852,35 +16852,35 @@
         }
       ],
       "variant_id": "metatft-426024__0efdbcd2",
-      "win_rate_posterior": 0.0869
+      "win_rate_posterior": 0.0867
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFloraFatalisAugment",
-      "avg_place_posterior": 4.8312,
-      "avg_place_raw": 4.8315,
+      "avg_place_posterior": 4.8314,
+      "avg_place_raw": 4.8317,
       "build_deltas_shrunk": {
         "DA_18_Rammus": {
-          "raw_delta": -2.042,
-          "shrunk_delta": -0.0355
+          "raw_delta": -2.038,
+          "shrunk_delta": -0.0354
         },
         "DA_18_RekSai": {
-          "raw_delta": -1.192,
-          "shrunk_delta": -0.0262
+          "raw_delta": -1.062,
+          "shrunk_delta": -0.0366
         },
         "DA_18_Teemo": {
-          "raw_delta": -0.743,
-          "shrunk_delta": -0.1548
+          "raw_delta": -0.728,
+          "shrunk_delta": -0.1526
         },
         "DA_18_Veigar": {
-          "raw_delta": -0.54,
-          "shrunk_delta": -0.1582
+          "raw_delta": -0.542,
+          "shrunk_delta": -0.1591
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426044__bb1c9aad",
       "core_signature_hash": "56537e54b4f1582c",
-      "count": 113509,
+      "count": 113421,
       "early_item_holder": "DA_18_Veigar",
       "early_units": [
         {
@@ -16914,24 +16914,24 @@
       "min_gold_floor": 30,
       "name_vi": "Teemo Thực Vật",
       "place_probs_posterior": [
-        0.050908,
-        0.109001,
-        0.137627,
-        0.148584,
-        0.15148,
-        0.14411,
-        0.133351,
-        0.124939
+        0.050816,
+        0.10905,
+        0.137566,
+        0.148611,
+        0.151465,
+        0.144292,
+        0.133367,
+        0.124833
       ],
       "places_raw": [
-        5769,
-        12371,
-        15624,
-        16869,
-        17198,
-        16360,
-        15137,
-        14181
+        5754,
+        12367,
+        15605,
+        16859,
+        17183,
+        16368,
+        15127,
+        14158
       ],
       "preferred_augments": [
         "DA_18_SprykinAugment",
@@ -16949,7 +16949,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4461,
+      "top4_rate_posterior": 0.446,
       "units": [
         {
           "bis_items": [
@@ -17017,7 +17017,7 @@
           "bis_items": [
             "DA_GargoyleStoneplate",
             "DA_SpiritVisage",
-            "DA_SunfireCape"
+            "DA_SteadfastHeart"
           ],
           "id": "DA_18_RekSai",
           "is_core": true,
@@ -17049,28 +17049,28 @@
         }
       ],
       "variant_id": "metatft-426044__bb1c9aad",
-      "win_rate_posterior": 0.0509
+      "win_rate_posterior": 0.0508
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.8397,
-      "avg_place_raw": 4.8406,
+      "avg_place_posterior": 4.8396,
+      "avg_place_raw": 4.8405,
       "build_deltas_shrunk": {
         "DA_18_Azir": {
-          "raw_delta": -0.328,
-          "shrunk_delta": -0.1009
+          "raw_delta": -0.315,
+          "shrunk_delta": -0.097
         },
         "DA_CrimsonRaptor18": {
-          "raw_delta": -1.566,
-          "shrunk_delta": -0.0213
+          "raw_delta": -1.56,
+          "shrunk_delta": -0.0212
         },
         "DA_Krug18": {
-          "raw_delta": -0.78,
-          "shrunk_delta": -0.0207
+          "raw_delta": -0.851,
+          "shrunk_delta": -0.0233
         },
         "DA_Vi18": {
-          "raw_delta": -0.673,
-          "shrunk_delta": -0.0616
+          "raw_delta": -1.224,
+          "shrunk_delta": -0.0201
         }
       },
       "carousel_priority": [
@@ -17082,7 +17082,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_azir_reroll__81f224a4",
       "core_signature_hash": "b0f464ed3487fc4e",
-      "count": 41902,
+      "count": 41876,
       "early_item_holder": "DA_18_Yunara",
       "early_units": [
         {
@@ -17116,24 +17116,24 @@
       "min_gold_floor": 30,
       "name_vi": "Azir Gai Đen · Yunara",
       "place_probs_posterior": [
-        0.066774,
-        0.113381,
-        0.12674,
-        0.135571,
-        0.137882,
-        0.139717,
-        0.143501,
-        0.136434
+        0.06691,
+        0.113214,
+        0.126818,
+        0.135536,
+        0.137919,
+        0.139661,
+        0.143447,
+        0.136495
       ],
       "places_raw": [
-        2791,
-        4750,
+        2795,
+        4740,
         5311,
-        5682,
-        5779,
-        5856,
-        6015,
-        5718
+        5677,
+        5777,
+        5850,
+        6009,
+        5717
       ],
       "preferred_augments": [
         "DA_ChampDelivery",
@@ -17235,28 +17235,28 @@
         }
       ],
       "variant_id": "set-18-azir-reroll__81f224a4",
-      "win_rate_posterior": 0.0668
+      "win_rate_posterior": 0.0669
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.9601,
-      "avg_place_raw": 4.9606,
+      "avg_place_posterior": 4.961,
+      "avg_place_raw": 4.9615,
       "build_deltas_shrunk": {
         "DA_18_Akali_AD": {
-          "raw_delta": -0.254,
-          "shrunk_delta": -0.0872
+          "raw_delta": -0.249,
+          "shrunk_delta": -0.0853
         },
         "DA_18_Camille": {
-          "raw_delta": -0.752,
-          "shrunk_delta": -0.129
+          "raw_delta": -0.724,
+          "shrunk_delta": -0.1248
         },
         "DA_18_Ornn": {
-          "raw_delta": -0.474,
-          "shrunk_delta": -0.1712
+          "raw_delta": -0.481,
+          "shrunk_delta": -0.1731
         },
         "DA_18_Varus": {
-          "raw_delta": -1.285,
-          "shrunk_delta": -0.0971
+          "raw_delta": -1.283,
+          "shrunk_delta": -0.0969
         }
       },
       "carousel_priority": [
@@ -17268,7 +17268,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_solar_melee__ca9a8c75",
       "core_signature_hash": "4106a4d8be9d662a",
-      "count": 108646,
+      "count": 108510,
       "early_item_holder": "DA_18_Camille",
       "early_units": [
         {
@@ -17302,24 +17302,24 @@
       "min_gold_floor": 30,
       "name_vi": "Akali Hỏa Ngục",
       "place_probs_posterior": [
-        0.063044,
-        0.103193,
-        0.124386,
-        0.131651,
-        0.136082,
-        0.139908,
-        0.14285,
-        0.158886
+        0.063095,
+        0.103157,
+        0.124229,
+        0.131613,
+        0.135977,
+        0.139954,
+        0.142955,
+        0.15902
       ],
       "places_raw": [
-        6842,
-        11209,
-        13514,
-        14304,
-        14786,
-        15202,
-        15522,
-        17267
+        6839,
+        11191,
+        13480,
+        14282,
+        14756,
+        15188,
+        15514,
+        17260
       ],
       "preferred_augments": [
         "DA_PandorasBench",
@@ -17337,7 +17337,7 @@
       "stock_catalog_jaccard": 1.0,
       "stock_catalog_target_id": "META_Akali_Mat_Troi",
       "tier": "C",
-      "top4_rate_posterior": 0.4223,
+      "top4_rate_posterior": 0.4221,
       "units": [
         {
           "bis_items": [
@@ -17427,35 +17427,35 @@
         }
       ],
       "variant_id": "set-18-solar-melee__ca9a8c75",
-      "win_rate_posterior": 0.063
+      "win_rate_posterior": 0.0631
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.9713,
-      "avg_place_raw": 4.9722,
+      "avg_place_posterior": 4.9702,
+      "avg_place_raw": 4.9711,
       "build_deltas_shrunk": {
         "DA_Brambleback18": {
-          "raw_delta": -1.331,
-          "shrunk_delta": -0.0244
+          "raw_delta": -1.328,
+          "shrunk_delta": -0.0243
         },
         "DA_CrimsonRaptor18": {
-          "raw_delta": -1.051,
-          "shrunk_delta": -0.0241
+          "raw_delta": -1.006,
+          "shrunk_delta": -0.023
         },
         "DA_Gromp18_AP": {
-          "raw_delta": -1.801,
+          "raw_delta": -1.797,
           "shrunk_delta": -0.0211
         },
         "DA_Scuttlecrab18": {
-          "raw_delta": -1.561,
-          "shrunk_delta": -0.0257
+          "raw_delta": -1.421,
+          "shrunk_delta": -0.0338
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426051__86b2268b",
       "core_signature_hash": "0a49762caa34a29d",
-      "count": 65605,
+      "count": 65545,
       "early_item_holder": "DA_18_Sentry",
       "early_units": [
         {
@@ -17489,24 +17489,24 @@
       "min_gold_floor": 30,
       "name_vi": "Cóc Thành Tinh Gromp Quái Rừng",
       "place_probs_posterior": [
-        0.061,
-        0.097636,
-        0.12692,
-        0.13558,
-        0.139779,
-        0.138733,
-        0.142202,
-        0.15815
+        0.060979,
+        0.097786,
+        0.12696,
+        0.135612,
+        0.139755,
+        0.138799,
+        0.142134,
+        0.157975
       ],
       "places_raw": [
-        3994,
-        6402,
-        8327,
-        8896,
-        9172,
-        9103,
-        9331,
-        10380
+        3989,
+        6406,
+        8322,
+        8890,
+        9162,
+        9099,
+        9318,
+        10359
       ],
       "preferred_augments": [
         "DA_18_RiftbeastTraitAugment",
@@ -17524,7 +17524,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4211,
+      "top4_rate_posterior": 0.4213,
       "units": [
         {
           "bis_items": [
@@ -17576,9 +17576,9 @@
         },
         {
           "bis_items": [
-            "DA_Evenshroud",
             "DA_GargoyleStoneplate",
-            "DA_SunfireCape"
+            "DA_SpiritVisage",
+            "DA_SpiritVisage"
           ],
           "id": "DA_Scuttlecrab18",
           "is_core": true,
@@ -17624,23 +17624,23 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.9931,
-      "avg_place_raw": 4.994,
+      "avg_place_posterior": 4.9938,
+      "avg_place_raw": 4.9947,
       "build_deltas_shrunk": {
         "DA_18_Aphelios": {
-          "raw_delta": -1.11,
-          "shrunk_delta": -0.0863
+          "raw_delta": -1.079,
+          "shrunk_delta": -0.0846
         },
         "DA_18_Kennen": {
-          "raw_delta": -1.782,
+          "raw_delta": -1.781,
           "shrunk_delta": -0.0192
         },
         "DA_Amumu18": {
-          "raw_delta": -2.055,
+          "raw_delta": -2.054,
           "shrunk_delta": -0.0221
         },
         "DA_Lux18_Base": {
-          "raw_delta": -1.964,
+          "raw_delta": -1.963,
           "shrunk_delta": -0.0414
         }
       },
@@ -17648,7 +17648,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426055__606fd783",
       "core_signature_hash": "385a30eaabce9a6e",
-      "count": 74361,
+      "count": 74288,
       "early_item_holder": "DA_18_Akali_AD",
       "early_units": [
         {
@@ -17682,24 +17682,24 @@
       "min_gold_floor": 40,
       "name_vi": "Kennen Hỏa Ngục · Aphelios",
       "place_probs_posterior": [
-        0.079597,
-        0.094725,
-        0.110907,
-        0.122414,
-        0.132601,
-        0.143997,
-        0.151353,
-        0.164406
+        0.079702,
+        0.09459,
+        0.110841,
+        0.122292,
+        0.132637,
+        0.144017,
+        0.15138,
+        0.164541
       ],
       "places_raw": [
-        5914,
-        7040,
-        8245,
-        9102,
-        9861,
-        10710,
-        11258,
-        12231
+        5916,
+        7023,
+        8232,
+        9084,
+        9854,
+        10701,
+        11249,
+        12229
       ],
       "preferred_augments": [
         "DA_18_InfernoTraitAugment",
@@ -17717,7 +17717,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4076,
+      "top4_rate_posterior": 0.4074,
       "units": [
         {
           "bis_items": [
@@ -17823,35 +17823,35 @@
         }
       ],
       "variant_id": "metatft-426055__606fd783",
-      "win_rate_posterior": 0.0796
+      "win_rate_posterior": 0.0797
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.9954,
-      "avg_place_raw": 4.9972,
+      "avg_place_posterior": 4.9972,
+      "avg_place_raw": 4.999,
       "build_deltas_shrunk": {
         "DA_18_Azir": {
-          "raw_delta": -1.699,
+          "raw_delta": -1.697,
           "shrunk_delta": -0.0215
         },
         "DA_18_Zyra": {
-          "raw_delta": -0.872,
-          "shrunk_delta": -0.036
+          "raw_delta": -0.87,
+          "shrunk_delta": -0.0359
         },
         "DA_Amumu18": {
-          "raw_delta": -0.976,
-          "shrunk_delta": -0.025
+          "raw_delta": -0.908,
+          "shrunk_delta": -0.0241
         },
         "DA_Vi18": {
-          "raw_delta": -0.598,
-          "shrunk_delta": -0.0093
+          "raw_delta": -0.596,
+          "shrunk_delta": -0.0092
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426043__724c7fb7",
       "core_signature_hash": "3f5051f6443cb0a3",
-      "count": 34699,
+      "count": 34698,
       "early_item_holder": "DA_18_Veigar",
       "early_units": [
         {
@@ -17885,24 +17885,24 @@
       "min_gold_floor": 30,
       "name_vi": "Azir Triệu Hồi",
       "place_probs_posterior": [
-        0.061265,
-        0.093807,
-        0.122893,
-        0.129045,
-        0.143251,
-        0.150199,
-        0.152097,
-        0.147443
+        0.061151,
+        0.093609,
+        0.122896,
+        0.128906,
+        0.143399,
+        0.150232,
+        0.152302,
+        0.147505
       ],
       "places_raw": [
-        2118,
-        3251,
+        2114,
+        3244,
         4264,
-        4478,
-        4973,
-        5215,
-        5281,
-        5119
+        4473,
+        4978,
+        5216,
+        5288,
+        5121
       ],
       "preferred_augments": [
         "DA_BlackthornTraitAugment",
@@ -17920,7 +17920,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.407,
+      "top4_rate_posterior": 0.4066,
       "units": [
         {
           "bis_items": [
@@ -18020,27 +18020,27 @@
         }
       ],
       "variant_id": "metatft-426043__724c7fb7",
-      "win_rate_posterior": 0.0613
+      "win_rate_posterior": 0.0612
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 5.0102,
-      "avg_place_raw": 5.0113,
+      "avg_place_posterior": 5.0095,
+      "avg_place_raw": 5.0107,
       "build_deltas_shrunk": {
         "DA_18_Ahri": {
-          "raw_delta": -0.984,
-          "shrunk_delta": -0.0604
+          "raw_delta": -0.943,
+          "shrunk_delta": -0.0586
         },
         "DA_18_Alune": {
-          "raw_delta": -1.927,
+          "raw_delta": -1.926,
           "shrunk_delta": -0.063
         },
         "DA_18_Sett": {
-          "raw_delta": -1.984,
+          "raw_delta": -1.983,
           "shrunk_delta": -0.027
         },
         "DA_Fiddlesticks18": {
-          "raw_delta": -1.961,
+          "raw_delta": -1.959,
           "shrunk_delta": -0.023
         }
       },
@@ -18048,7 +18048,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426052__c7669afb",
       "core_signature_hash": "fece3d7500721240",
-      "count": 55876,
+      "count": 55780,
       "early_item_holder": "DA_Karma18",
       "early_units": [
         {
@@ -18082,24 +18082,24 @@
       "min_gold_floor": 30,
       "name_vi": "Alune Thuật Sư",
       "place_probs_posterior": [
-        0.070502,
-        0.095207,
-        0.113265,
-        0.126925,
-        0.136423,
-        0.144457,
-        0.152847,
-        0.160374
+        0.070711,
+        0.095192,
+        0.113066,
+        0.126929,
+        0.136496,
+        0.144401,
+        0.15302,
+        0.160185
       ],
       "places_raw": [
-        3933,
-        5316,
-        6327,
-        7092,
-        7624,
-        8074,
-        8544,
-        8966
+        3938,
+        5306,
+        6305,
+        7080,
+        7615,
+        8057,
+        8539,
+        8940
       ],
       "preferred_augments": [
         "DA_18_BlossomTraitAugment",
@@ -18227,27 +18227,27 @@
         }
       ],
       "variant_id": "metatft-426052__c7669afb",
-      "win_rate_posterior": 0.0705
+      "win_rate_posterior": 0.0707
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemBlackthorn",
-      "avg_place_posterior": 5.1978,
-      "avg_place_raw": 5.1989,
+      "avg_place_posterior": 5.1976,
+      "avg_place_raw": 5.1988,
       "build_deltas_shrunk": {
         "DA_18_Azir": {
           "raw_delta": -1.544,
           "shrunk_delta": -0.0368
         },
         "DA_18_KhaZix": {
-          "raw_delta": -0.927,
-          "shrunk_delta": -0.0319
+          "raw_delta": -0.918,
+          "shrunk_delta": -0.0308
         },
         "DA_18_Malphite": {
-          "raw_delta": -2.058,
+          "raw_delta": -2.057,
           "shrunk_delta": -0.0241
         },
         "DA_18_Warwick": {
-          "raw_delta": -1.325,
+          "raw_delta": -1.324,
           "shrunk_delta": -0.013
         }
       },
@@ -18255,7 +18255,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426056__6ff78ff8",
       "core_signature_hash": "2791f35065a4e8d2",
-      "count": 79001,
+      "count": 78977,
       "early_item_holder": "DA_18_Warwick",
       "early_units": [
         {
@@ -18289,24 +18289,24 @@
       "min_gold_floor": 30,
       "name_vi": "Azir Gai Đen · Warwick",
       "place_probs_posterior": [
-        0.05597,
-        0.086267,
-        0.105947,
-        0.121327,
-        0.135971,
-        0.152295,
-        0.165308,
-        0.176915
+        0.055884,
+        0.086407,
+        0.105803,
+        0.121478,
+        0.136025,
+        0.152278,
+        0.165207,
+        0.176918
       ],
       "places_raw": [
-        4413,
-        6810,
-        8367,
-        9584,
-        10743,
-        12035,
-        13065,
-        13984
+        4405,
+        6819,
+        8353,
+        9593,
+        10744,
+        12030,
+        13053,
+        13980
       ],
       "preferred_augments": [
         "DA_BlackthornTraitAugment",
@@ -18324,7 +18324,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.3695,
+      "top4_rate_posterior": 0.3696,
       "units": [
         {
           "bis_items": [
@@ -18420,28 +18420,28 @@
         }
       ],
       "variant_id": "metatft-426056__6ff78ff8",
-      "win_rate_posterior": 0.056
+      "win_rate_posterior": 0.0559
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemBlackthorn",
-      "avg_place_posterior": 5.2072,
-      "avg_place_raw": 5.2134,
+      "avg_place_posterior": 5.2075,
+      "avg_place_raw": 5.2137,
       "build_deltas_shrunk": {
         "DA_18_Alistar": {
-          "raw_delta": -0.847,
-          "shrunk_delta": -0.0385
+          "raw_delta": -0.807,
+          "shrunk_delta": -0.038
         },
         "DA_18_Azir": {
-          "raw_delta": -0.389,
-          "shrunk_delta": -0.0049
+          "raw_delta": -0.365,
+          "shrunk_delta": -0.0046
         },
         "DA_18_Warwick": {
-          "raw_delta": -1.559,
-          "shrunk_delta": -0.0285
+          "raw_delta": -1.459,
+          "shrunk_delta": -0.0253
         },
         "DA_18_Yunara": {
-          "raw_delta": -0.664,
-          "shrunk_delta": -0.1596
+          "raw_delta": -0.67,
+          "shrunk_delta": -0.1611
         }
       },
       "carousel_priority": [
@@ -18453,7 +18453,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_set_18_moo_nara__1f3f7852",
       "core_signature_hash": "0aad2bf2a203a12e",
-      "count": 15395,
+      "count": 15389,
       "early_item_holder": "DA_18_Yunara",
       "early_units": [
         {
@@ -18487,24 +18487,24 @@
       "min_gold_floor": 30,
       "name_vi": "Warwick Gai Đen · Yunara",
       "place_probs_posterior": [
-        0.053913,
-        0.089554,
-        0.106904,
-        0.117093,
-        0.134656,
-        0.151257,
-        0.168754,
-        0.177869
+        0.053869,
+        0.089332,
+        0.107139,
+        0.117009,
+        0.134772,
+        0.151251,
+        0.168884,
+        0.177744
       ],
       "places_raw": [
-        821,
-        1374,
-        1643,
-        1801,
-        2074,
-        2332,
-        2604,
-        2746
+        820,
+        1370,
+        1646,
+        1799,
+        2075,
+        2331,
+        2605,
+        2743
       ],
       "preferred_augments": [
         "DA_WorththeWaitII",
@@ -18522,7 +18522,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.3675,
+      "top4_rate_posterior": 0.3673,
       "units": [
         {
           "bis_items": [
@@ -18612,31 +18612,31 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 5.327,
-      "avg_place_raw": 5.329,
+      "avg_place_posterior": 5.3264,
+      "avg_place_raw": 5.3284,
       "build_deltas_shrunk": {
         "DA_18_Azir": {
-          "raw_delta": -1.129,
-          "shrunk_delta": -0.0207
+          "raw_delta": -1.134,
+          "shrunk_delta": -0.0208
         },
         "DA_18_Malphite": {
-          "raw_delta": -1.149,
-          "shrunk_delta": -0.0435
+          "raw_delta": -1.128,
+          "shrunk_delta": -0.0447
         },
         "DA_18_RekSai": {
-          "raw_delta": -1.764,
-          "shrunk_delta": -0.0273
+          "raw_delta": -1.769,
+          "shrunk_delta": -0.0274
         },
         "DA_18_Veigar": {
-          "raw_delta": -1.112,
-          "shrunk_delta": -0.0295
+          "raw_delta": -1.185,
+          "shrunk_delta": -0.0325
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426049__85d644c0",
       "core_signature_hash": "ff77f5458703b002",
-      "count": 58018,
+      "count": 57981,
       "early_item_holder": "DA_18_Veigar",
       "early_units": [
         {
@@ -18670,24 +18670,24 @@
       "min_gold_floor": 30,
       "name_vi": "Veigar Gai Đen",
       "place_probs_posterior": [
-        0.053002,
-        0.080082,
-        0.097681,
-        0.116563,
-        0.134666,
-        0.147819,
-        0.167176,
-        0.203011
+        0.052915,
+        0.080099,
+        0.09795,
+        0.116499,
+        0.134665,
+        0.147896,
+        0.167042,
+        0.202934
       ],
       "places_raw": [
-        3066,
-        4640,
-        5663,
-        6761,
-        7814,
-        8579,
-        9705,
-        11790
+        3059,
+        4638,
+        5675,
+        6753,
+        7809,
+        8578,
+        9691,
+        11778
       ],
       "preferred_augments": [
         "DA_BlackthornTraitAugment",
@@ -18705,7 +18705,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.3473,
+      "top4_rate_posterior": 0.3475,
       "units": [
         {
           "bis_items": [
@@ -18805,35 +18805,35 @@
         }
       ],
       "variant_id": "metatft-426049__85d644c0",
-      "win_rate_posterior": 0.053
+      "win_rate_posterior": 0.0529
     },
     {
-      "activation_emblem_or_augment": null,
-      "avg_place_posterior": 5.4492,
-      "avg_place_raw": 5.4506,
+      "activation_emblem_or_augment": "DA_18_EmblemRapidfire",
+      "avg_place_posterior": 5.4499,
+      "avg_place_raw": 5.4514,
       "build_deltas_shrunk": {
         "DA_18_Lillia": {
-          "raw_delta": -1.669,
-          "shrunk_delta": -0.0589
+          "raw_delta": -1.664,
+          "shrunk_delta": -0.0588
         },
         "DA_18_Rakan": {
-          "raw_delta": -2.13,
-          "shrunk_delta": -0.027
+          "raw_delta": -2.125,
+          "shrunk_delta": -0.0269
         },
         "DA_18_Tristana": {
-          "raw_delta": -1.391,
-          "shrunk_delta": -0.0242
+          "raw_delta": -1.497,
+          "shrunk_delta": -0.0175
         },
         "DA_18_Xayah": {
-          "raw_delta": -1.452,
-          "shrunk_delta": -0.0778
+          "raw_delta": -1.447,
+          "shrunk_delta": -0.0775
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
-      "catalog_target_id": "META_V2_metatft_426058__6cb47efd",
+      "catalog_target_id": "META_V2_metatft_426058__97ab2a25",
       "core_signature_hash": "3696d514f706a487",
-      "count": 91275,
+      "count": 91206,
       "early_item_holder": "DA_18_Varus",
       "early_units": [
         {
@@ -18865,26 +18865,26 @@
       "levelling_style": "lv5_reroll",
       "max_level_target": 8,
       "min_gold_floor": 30,
-      "name_vi": "Xayah Tiên Linh · Tristana",
+      "name_vi": "Xayah Liên Kích",
       "place_probs_posterior": [
-        0.06145,
-        0.072204,
-        0.08968,
-        0.106068,
-        0.123449,
-        0.139222,
-        0.166008,
-        0.241919
+        0.061331,
+        0.072215,
+        0.089682,
+        0.106017,
+        0.123433,
+        0.139273,
+        0.166156,
+        0.241893
       ],
       "places_raw": [
-        5601,
-        6583,
-        8180,
-        9678,
-        11267,
-        12709,
-        15158,
-        22099
+        5586,
+        6579,
+        8174,
+        9666,
+        11257,
+        12704,
+        15160,
+        22080
       ],
       "preferred_augments": [
         "DA_18_FaeTraitAugment",
@@ -18902,7 +18902,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.3294,
+      "top4_rate_posterior": 0.3292,
       "units": [
         {
           "bis_items": [
@@ -18920,9 +18920,9 @@
         },
         {
           "bis_items": [
-            "DA_Deathblade",
-            "DA_GiantSlayer",
-            "DA_GuinsoosRageblade"
+            "DA_18_EmblemRapidfire",
+            "DA_GuinsoosRageblade",
+            "DA_HextechGunblade"
           ],
           "id": "DA_18_Tristana",
           "is_core": true,
@@ -19001,36 +19001,36 @@
           "weight": 1.0
         }
       ],
-      "variant_id": "metatft-426058__6cb47efd",
-      "win_rate_posterior": 0.0614
+      "variant_id": "metatft-426058__97ab2a25",
+      "win_rate_posterior": 0.0613
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 5.5733,
-      "avg_place_raw": 5.5735,
+      "avg_place_posterior": 5.573,
+      "avg_place_raw": 5.5733,
       "build_deltas_shrunk": {
         "DA_18_Cassiopeia": {
-          "raw_delta": -1.323,
-          "shrunk_delta": -0.4716
+          "raw_delta": -1.324,
+          "shrunk_delta": -0.4721
         },
         "DA_18_Elise": {
-          "raw_delta": -1.123,
-          "shrunk_delta": -0.5238
+          "raw_delta": -1.116,
+          "shrunk_delta": -0.5205
         },
         "DA_18_Morgana": {
-          "raw_delta": -0.953,
-          "shrunk_delta": -0.3414
+          "raw_delta": -0.96,
+          "shrunk_delta": -0.3442
         },
         "DA_Sentinel18": {
-          "raw_delta": -0.649,
-          "shrunk_delta": -0.2191
+          "raw_delta": -0.617,
+          "shrunk_delta": -0.2086
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426054__c1a4f17f",
       "core_signature_hash": "f88bf669ea45af54",
-      "count": 584957,
+      "count": 584629,
       "early_item_holder": "DA_18_Cassiopeia",
       "early_units": [
         {
@@ -19064,24 +19064,24 @@
       "min_gold_floor": 30,
       "name_vi": "Morgana Tiên Hắc Ám",
       "place_probs_posterior": [
-        0.078469,
-        0.051762,
-        0.067689,
-        0.090012,
-        0.118389,
-        0.155897,
+        0.078516,
+        0.051752,
+        0.067711,
+        0.089961,
+        0.118404,
+        0.155907,
         0.201438,
-        0.236344
+        0.236311
       ],
       "places_raw": [
-        45896,
-        30268,
-        39586,
-        52647,
-        69251,
-        91197,
-        117844,
-        138268
+        45897,
+        30245,
+        39577,
+        52588,
+        69221,
+        91152,
+        117778,
+        138171
       ],
       "preferred_augments": [
         "DA_18_CovenTraitAugment",
@@ -19203,31 +19203,31 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 5.6261,
-      "avg_place_raw": 5.6357,
+      "avg_place_posterior": 5.6271,
+      "avg_place_raw": 5.6367,
       "build_deltas_shrunk": {
         "DA_18_Aphelios": {
-          "raw_delta": -0.729,
-          "shrunk_delta": -0.005
+          "raw_delta": -0.735,
+          "shrunk_delta": -0.0051
         },
         "DA_18_KhaZix": {
-          "raw_delta": -1.106,
-          "shrunk_delta": -0.0119
+          "raw_delta": -1.112,
+          "shrunk_delta": -0.012
         },
         "DA_18_Rengar": {
-          "raw_delta": -1.765,
+          "raw_delta": -1.771,
           "shrunk_delta": -0.0139
         },
         "DA_Fiddlesticks18": {
-          "raw_delta": -0.848,
-          "shrunk_delta": -0.0099
+          "raw_delta": -0.854,
+          "shrunk_delta": -0.01
         }
       },
       "carousel_priority": [],
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426057__41d0ba61",
       "core_signature_hash": "ded110d8d23d7015",
-      "count": 16944,
+      "count": 16934,
       "early_item_holder": "DA_18_Akali_AD",
       "early_units": [
         {
@@ -19261,24 +19261,24 @@
       "min_gold_floor": 30,
       "name_vi": "Kha'Zix Khắc Tinh · Fiddlesticks",
       "place_probs_posterior": [
-        0.039966,
-        0.060277,
-        0.084359,
-        0.101869,
-        0.132693,
-        0.158431,
-        0.18826,
-        0.234145
+        0.039756,
+        0.060313,
+        0.084408,
+        0.102045,
+        0.132244,
+        0.158875,
+        0.188019,
+        0.23434
       ],
       "places_raw": [
-        666,
+        662,
         1012,
         1423,
-        1722,
-        2249,
-        2689,
-        3199,
-        3984
+        1724,
+        2240,
+        2695,
+        3193,
+        3985
       ],
       "preferred_augments": [
         "DA_18_InfernoTraitAugment",
@@ -19368,27 +19368,27 @@
         }
       ],
       "variant_id": "metatft-426057__41d0ba61",
-      "win_rate_posterior": 0.04
+      "win_rate_posterior": 0.0398
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemSlayer",
-      "avg_place_posterior": 5.9694,
-      "avg_place_raw": 5.9735,
+      "avg_place_posterior": 5.9705,
+      "avg_place_raw": 5.9746,
       "build_deltas_shrunk": {
         "DA_18_Alune": {
-          "raw_delta": -1.158,
-          "shrunk_delta": -0.0223
+          "raw_delta": -1.225,
+          "shrunk_delta": -0.0247
         },
         "DA_18_Diana": {
-          "raw_delta": -1.293,
+          "raw_delta": -1.296,
           "shrunk_delta": -0.0176
         },
         "DA_18_Elise": {
-          "raw_delta": -1.261,
-          "shrunk_delta": -0.2016
+          "raw_delta": -1.215,
+          "shrunk_delta": -0.1954
         },
         "DA_18_Hecarim": {
-          "raw_delta": -1.508,
+          "raw_delta": -1.51,
           "shrunk_delta": -0.029
         }
       },
@@ -19396,7 +19396,7 @@
       "catalog_jaccard": 1.0,
       "catalog_target_id": "META_V2_metatft_426059__6e954e2d",
       "core_signature_hash": "5ab1fa2e848c69c5",
-      "count": 53661,
+      "count": 53656,
       "early_item_holder": "DA_18_Cassiopeia",
       "early_units": [
         {
@@ -19430,24 +19430,24 @@
       "min_gold_floor": 30,
       "name_vi": "Alune Tàn Phá",
       "place_probs_posterior": [
-        0.031821,
-        0.045223,
-        0.067982,
-        0.088596,
-        0.118347,
-        0.145218,
-        0.196726,
-        0.306087
+        0.031824,
+        0.04506,
+        0.067932,
+        0.088549,
+        0.118339,
+        0.145325,
+        0.196837,
+        0.306134
       ],
       "places_raw": [
         1695,
-        2415,
-        3639,
-        4748,
-        6349,
-        7795,
-        10567,
-        16453
+        2406,
+        3636,
+        4745,
+        6348,
+        7800,
+        10572,
+        16454
       ],
       "preferred_augments": [
         "DA_18_CovenTraitAugment",
@@ -19465,7 +19465,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.2336,
+      "top4_rate_posterior": 0.2334,
       "units": [
         {
           "bis_items": [
@@ -19567,7 +19567,7 @@
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -19613,14 +19613,14 @@
       "min_gold_floor": 30,
       "name_vi": "Zyra Triệu Hồi · Dũng Sĩ",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -19648,7 +19648,7 @@
       "stock_catalog_jaccard": 0.7407,
       "stock_catalog_target_id": "META_Zyra_Dung_Si",
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -19757,11 +19757,11 @@
         }
       ],
       "variant_id": "set-18-6-juggernaut-ap__5b0edcc1",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemElderwood",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -19807,14 +19807,14 @@
       "min_gold_floor": 30,
       "name_vi": "Aphelios Thần Rừng · Liên Kích",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -19842,7 +19842,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -19952,11 +19952,11 @@
         }
       ],
       "variant_id": "set-18-aphelios-vanguards-copy__ae30964c",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -20002,14 +20002,14 @@
       "min_gold_floor": 30,
       "name_vi": "Cassiopeia Tiên Hắc Ám",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -20037,7 +20037,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -20123,11 +20123,11 @@
         }
       ],
       "variant_id": "set-18-coven-elise__f00be8e6",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemElderwood",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -20173,14 +20173,14 @@
       "min_gold_floor": 40,
       "name_vi": "Draven Thần Rừng",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -20208,7 +20208,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -20318,11 +20318,11 @@
         }
       ],
       "variant_id": "set-18-elderwood-executioners-copy__ed607ff0",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemInferno",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -20368,14 +20368,14 @@
       "min_gold_floor": 40,
       "name_vi": "Ashe Hỏa Ngục · Kennen",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -20403,7 +20403,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -20517,11 +20517,11 @@
         }
       ],
       "variant_id": "set-18-inferno-fast-9__1fc10f22",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFae",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -20567,14 +20567,14 @@
       "min_gold_floor": 30,
       "name_vi": "Chim Mẹ Tiên Linh · Hecarim",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -20602,7 +20602,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -20697,11 +20697,11 @@
         }
       ],
       "variant_id": "set-18-mama-faek__47e49fa7",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemSlayer",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -20747,14 +20747,14 @@
       "min_gold_floor": 30,
       "name_vi": "Diana Tàn Phá",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -20782,7 +20782,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -20868,11 +20868,11 @@
         }
       ],
       "variant_id": "set-18-rengar-rr__3efa81f9",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -20918,14 +20918,14 @@
       "min_gold_floor": 30,
       "name_vi": "Sỏi Quái Rừng",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -20953,7 +20953,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -21051,11 +21051,11 @@
         }
       ],
       "variant_id": "set-18-riftbeast-reroll__de97a214",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemLunar",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -21101,14 +21101,14 @@
       "min_gold_floor": 40,
       "name_vi": "Alune Mặt Trăng · Lên Cấp 9",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -21136,7 +21136,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -21244,11 +21244,11 @@
         }
       ],
       "variant_id": "set-18-solar-eclipse__b49568e0",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -21294,14 +21294,14 @@
       "min_gold_floor": 30,
       "name_vi": "Teemo Thuật Sĩ · LeBlanc",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -21329,7 +21329,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -21427,11 +21427,11 @@
         }
       ],
       "variant_id": "set-18-sprykin-teemo-copy__e1bbfe1e",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -21477,14 +21477,14 @@
       "min_gold_floor": 30,
       "name_vi": "Kha'Zix Khắc Tinh · Rengar",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -21512,7 +21512,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -21601,11 +21601,11 @@
         }
       ],
       "variant_id": "set-18-unrivaled-reroll__e575418e",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -21651,14 +21651,14 @@
       "min_gold_floor": 30,
       "name_vi": "Veigar Thuật Sư",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -21686,7 +21686,7 @@
       "stock_catalog_jaccard": 1.0,
       "stock_catalog_target_id": "META_Veigar_Thuat_Su",
       "tier": "A",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -21771,11 +21771,11 @@
         }
       ],
       "variant_id": "set-18-veigar-consuming-flora-copy__5c0252ef",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFae",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -21821,14 +21821,14 @@
       "min_gold_floor": 30,
       "name_vi": "Aphelios Tiên Linh",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -21856,7 +21856,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -21950,11 +21950,11 @@
         }
       ],
       "variant_id": "set-18-afaelios__4d8a47bf",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemSpellweaver",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -22000,14 +22000,14 @@
       "min_gold_floor": 30,
       "name_vi": "Ahri Thuật Sư",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -22035,7 +22035,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -22133,11 +22133,11 @@
         }
       ],
       "variant_id": "set-18-ahri-morgana-copy__8d685809",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemElderwood",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -22183,14 +22183,14 @@
       "min_gold_floor": 30,
       "name_vi": "Ezreal Thần Rừng · Đao Phủ",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -22218,7 +22218,7 @@
       "stock_catalog_jaccard": 0.6,
       "stock_catalog_target_id": "META_Ezreal_Than_Rung",
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -22331,11 +22331,11 @@
         }
       ],
       "variant_id": "set-18-elderwood-executioners__6dd45ca2",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -22379,16 +22379,16 @@
       "levelling_style": "lv5_reroll",
       "max_level_target": 8,
       "min_gold_floor": 30,
-      "name_vi": "Xayah Tiên Linh · Kayle",
+      "name_vi": "Xayah Tiên Linh",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -22416,7 +22416,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -22517,11 +22517,11 @@
         }
       ],
       "variant_id": "set-18-embiggen-xayah__01a54d3c",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFae",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -22567,14 +22567,14 @@
       "min_gold_floor": 30,
       "name_vi": "Ezreal Tiên Linh",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -22602,7 +22602,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -22706,11 +22706,11 @@
         }
       ],
       "variant_id": "set-18-fae-ezreal__e40c3dab",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -22756,14 +22756,14 @@
       "min_gold_floor": 30,
       "name_vi": "Aphelios Liên Kích · Bụi Gai Đỏ",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -22791,7 +22791,7 @@
       "stock_catalog_jaccard": 0.7333,
       "stock_catalog_target_id": "META_Aphelios_Tien_Phong",
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -22889,11 +22889,11 @@
         }
       ],
       "variant_id": "set-18-moon-fire__bfd0adc3",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -22939,14 +22939,14 @@
       "min_gold_floor": 30,
       "name_vi": "Sivir Thợ Săn · Ashe",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -22974,7 +22974,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -23071,11 +23071,11 @@
         }
       ],
       "variant_id": "set-18-primal-jungle-copy__4e20aa52",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -23121,14 +23121,14 @@
       "min_gold_floor": 30,
       "name_vi": "Ahri Hoa Linh · Thuật Sư",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -23156,7 +23156,7 @@
       "stock_catalog_jaccard": 0.8148,
       "stock_catalog_target_id": "META_Ahri_Hoa_Linh",
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -23266,11 +23266,11 @@
         }
       ],
       "variant_id": "set-18-spellweavers__fb22e23f",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -23316,14 +23316,14 @@
       "min_gold_floor": 40,
       "name_vi": "Ashe Hoa Linh · Thợ Săn",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -23351,7 +23351,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "B",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -23457,11 +23457,11 @@
         }
       ],
       "variant_id": "set-18-spirit-blossom__9b1b9c14",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -23507,14 +23507,14 @@
       "min_gold_floor": 30,
       "name_vi": "Morgana Thuật Sĩ · Nidalee",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -23542,7 +23542,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -23638,11 +23638,11 @@
         }
       ],
       "variant_id": "set-18-adaptor-nidalee__6b1931e3",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemBlackthorn",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -23688,14 +23688,14 @@
       "min_gold_floor": 30,
       "name_vi": "Zyra Gai Đen",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -23723,7 +23723,7 @@
       "stock_catalog_jaccard": 0.7,
       "stock_catalog_target_id": "META_Zyra_Trieu_Hoi",
       "tier": "C",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -23831,11 +23831,11 @@
         }
       ],
       "variant_id": "set-18-blackthorn-malphite__84af48c2",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -23881,14 +23881,14 @@
       "min_gold_floor": 40,
       "name_vi": "Ashe Hoa Linh · Rồng Ngàn Tuổi",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -23916,7 +23916,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -24012,11 +24012,11 @@
         }
       ],
       "variant_id": "set-18-blossom-fast-9__e7c5b4ce",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemInvoker",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -24062,14 +24062,14 @@
       "min_gold_floor": 30,
       "name_vi": "Morgana Thuật Sĩ · Bụi Gai Đỏ",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -24097,7 +24097,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -24205,11 +24205,11 @@
         }
       ],
       "variant_id": "set-18-cashout-morgana__3d442963",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": null,
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -24255,14 +24255,14 @@
       "min_gold_floor": 30,
       "name_vi": "Veigar Tinh Nghịch",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -24290,7 +24290,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -24385,11 +24385,11 @@
         }
       ],
       "variant_id": "set-18-dark-mages__847f288f",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemFae",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -24435,14 +24435,14 @@
       "min_gold_floor": 30,
       "name_vi": "Chim Mẹ Tiên Linh · Xayah",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -24470,7 +24470,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -24554,11 +24554,11 @@
         }
       ],
       "variant_id": "set-18-solar-mama__8cdf50b2",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     },
     {
       "activation_emblem_or_augment": "DA_18_EmblemSprykin",
-      "avg_place_posterior": 4.6039,
+      "avg_place_posterior": 4.6041,
       "avg_place_raw": null,
       "build_deltas_shrunk": {},
       "carousel_priority": [
@@ -24604,14 +24604,14 @@
       "min_gold_floor": 30,
       "name_vi": "Teemo Tinh Nghịch",
       "place_probs_posterior": [
-        0.110462,
-        0.119047,
-        0.124491,
-        0.127462,
-        0.128578,
-        0.12986,
-        0.130785,
-        0.129315
+        0.110442,
+        0.119084,
+        0.124479,
+        0.127442,
+        0.128554,
+        0.129859,
+        0.130805,
+        0.129335
       ],
       "places_raw": [
         0,
@@ -24639,7 +24639,7 @@
       "stock_catalog_jaccard": 0.0,
       "stock_catalog_target_id": null,
       "tier": "C",
-      "top4_rate_posterior": 0.4815,
+      "top4_rate_posterior": 0.4814,
       "units": [
         {
           "bis_items": [
@@ -24723,13 +24723,13 @@
         }
       ],
       "variant_id": "set-18-sprykin-teemo__a9972291",
-      "win_rate_posterior": 0.1105
+      "win_rate_posterior": 0.1104
     }
   ],
-  "embedded_expires_at_utc": "2026-12-14T06:42:43Z",
-  "expires_at_utc": "2026-12-03T06:42:43Z",
+  "embedded_expires_at_utc": "2026-12-14T07:30:57Z",
+  "expires_at_utc": "2026-12-03T07:30:57Z",
   "game_build_target": "18.7.6007566",
-  "generated_at_utc": "2026-11-30T06:42:43Z",
+  "generated_at_utc": "2026-11-30T07:30:57Z",
   "hud_badge_short": "M18·18.7",
   "items": {
     "DA_18_EmblemBlackthorn": {
@@ -34304,8 +34304,8 @@
       "item_deltas_shrunk": {
         "DA_ArchangelsStaff": 0.0,
         "DA_BlueBuff": 0.0,
-        "DA_HextechGunblade": 0.0,
         "DA_JeweledGauntlet": 0.0,
+        "DA_Morellonomicon": 0.0,
         "DA_RabadonsDeathcap": 0.0,
         "DA_SpearOfShojin": 0.0,
         "DA_StrikersFlail": 0.0,
